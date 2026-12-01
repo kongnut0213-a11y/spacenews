@@ -1,5 +1,5 @@
 #Satcat	Name	Type	State	Owner	LDate	DDate	Status	Mass	MassFlag	DryMass	DryFlag	Length	LFlag	Diameter	DFlag	Span	SpanFlag	Shape
-# Updated 2026 Nov 29 2213:46
+# Updated 2026 Dec  1 0007:51
 00005	Vanguard I	P	US	NRL	1958 Mar 17	-	O	2		2		0.1		0.1		0.1		Sphere
 00011	Vanguard II	P	US	BSC	1959 Feb 17	-	O	10		10		0.5		0.5		0.5		Sphere
 00012	Vanguard SLV-4 Stage 3	R3	US	BSC	1959 Feb 17	-	O	195		22		1.5		0.7		1.5		Cyl
@@ -8345,7 +8345,7 @@
 29331	deb DM2-39L SOZ-1	D  P	RU	KVR	1989 May 31	-	OX	0		0		0.0		0.0		0.0		-
 29339	deb DM2-39L SOZ-1	D  P	RU	KVR	1989 May 31	-	OX	0		0		0.0		0.0		0.0		-
 29344	deb DM2-39L SOZ-1	D  P	RU	KVR	1989 May 31	-	OX	0		0		0.0		0.0		0.0		-
-29347	deb DM2-39L SOZ-1	D  P	RU	KVR	1989 May 31	-	O	0		0		0.0		0.0		0.0		-
+29347	deb DM2-39L SOZ-1	D  P	RU	KVR	1989 May 31	-	OX	0		0		0.0		0.0		0.0		-
 29349	Mugunghwa 5	P   G	KR	KTELT/ADD	2006 Aug 22	-	O	4448		2000	?	5.0	?	2.5	?	38.0	?	Box + 2 Pan
 29350	Blok DM-SL No. 23L	R3	US	SEALP	2006 Aug 22	-	O	7400	?	3070	?	6.3		3.7		6.3		Cyl
 29355	deb Kosmos-1823	D  B	RU	RVSN	1987 Feb 20	-	O	0		0		0.0		0.0		0.0		-
@@ -9404,7 +9404,7 @@
 30974	deb FY-1C	D  W	CN	CASC	1999 May 10	2023 Nov 17	R	0		0		0.0		0.0		0.0		-
 30975	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
 30976	deb FY-1C	D  W	CN	CASC	1999 May 10	2025 Sep 30	R	0		0		0.0		0.0		0.0		-
-30977	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
+30977	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 30978	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 30979	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 30981	deb FY-1C	D  W	CN	CASC	1999 May 10	2025 Apr  4	R	0		0		0.0		0.0		0.0		-
@@ -11208,7 +11208,7 @@
 34193	deb Ariane V54	D  P	F	AE	1992 Oct 28	-	O	0		0		0.0		0.0		0.0		-
 34194	deb Ariane V54	D  P	F	AE	1992 Oct 28	-	O	0		0		0.0		0.0		0.0		-
 34195	deb Ariane V54	D  P	F	AE	1992 Oct 28	-	O	0		0		0.0		0.0		0.0		-
-34196	deb Ariane V54	D  P	F	AE	1992 Oct 28	-	O	0		0		0.0		0.0		0.0		-
+34196	deb Ariane V54	D  P	F	AE	1992 Oct 28	-	OX	0		0		0.0		0.0		0.0		-
 34197	deb Ariane V54	D  P	F	AE	1992 Oct 28	-	O	0		0		0.0		0.0		0.0		-
 34198	deb Ariane V54	D  P	F	AE	1992 Oct 28	-	O	0		0		0.0		0.0		0.0		-
 34199	deb Ariane V54	D  P	F	AE	1992 Oct 28	-	O	0		0		0.0		0.0		0.0		-
@@ -12657,7 +12657,7 @@
 36863	deb Meteor-2	D  B	SU	KVR	1982 Mar 25	-	O	0		0		0.0		0.0		0.0		-
 36864	deb Meteor-2	D  B	SU	KVR	1982 Mar 25	-	O	0		0		0.0		0.0		0.0		-
 36865	deb Meteor-2	D  B	SU	KVR	1982 Mar 25	-	O	0		0		0.0		0.0		0.0		-
-36866	deb Meteor-2	D  B	SU	KVR	1982 Mar 25	-	OX	0		0		0.0		0.0		0.0		-
+36866	deb Meteor-2	D  B	SU	KVR	1982 Mar 25	-	O	0		0		0.0		0.0		0.0		-
 36867	deb Meteor-2	D  B	SU	KVR	1982 Mar 25	-	O	0		0		0.0		0.0		0.0		-
 36868	AEHF SV-1	P --G---c	US	AFMCSW	2010 Aug 14	-	O	6200		4000	?	9.8		2.0	?	23.1		Box + 2 Pan
 36869	Centaur AV-019	R2      c	US	ULAL	2010 Aug 14	-	O	7950	?	2020		11.7		3.1		11.7		Cyl
@@ -12721,7 +12721,7 @@
 36985	Tianhui 1-01	P	CN	GCDX	2010 Aug 24	2025 Mar 15 1405	R	1000	?	1000	?	1.0	?	1.0	?	3.0	?	Box + 2 Pan
 36986	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 36987	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
-36989	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
+36989	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
 36990	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 36991	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 36994	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
@@ -12908,7 +12908,7 @@
 37293	deb Kosmos-2251	D  I	RU	KVR	1993 Jun 16	-	O	0		0		0.0		0.0		0.0		-
 37294	deb Kosmos-2251	D  I	RU	KVR	1993 Jun 16	2024 May 14	R	0		0		0.0		0.0		0.0		-
 37295	deb Kosmos-2251	D  I	RU	KVR	1993 Jun 16	-	O	0		0		0.0		0.0		0.0		-
-37296	deb Kosmos-2251	D  I	RU	KVR	1993 Jun 16	-	OX	0		0		0.0		0.0		0.0		-
+37296	deb Kosmos-2251	D  I	RU	KVR	1993 Jun 16	-	O	0		0		0.0		0.0		0.0		-
 37297	deb Kosmos-2251	D  I	RU	KVR	1993 Jun 16	2024 Aug 17	R	0		0		0.0		0.0		0.0		-
 37305	deb Kosmos-2251	D  I	RU	KVR	1993 Jun 16	-	O	0		0		0.0		0.0		0.0		-
 37306	deb Kosmos-2251	D  I	RU	KVR	1993 Jun 16	2024 Jun 11	R	0		0		0.0		0.0		0.0		-
@@ -13181,7 +13181,7 @@
 37695	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 37696	deb FY-1C	D  W	CN	CASC	1999 May 10	2023 Aug 15	R	0		0		0.0		0.0		0.0		-
 37697	deb FY-1C	D  W	CN	CASC	1999 May 10	2023 Jul  7	R	0		0		0.0		0.0		0.0		-
-37698	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
+37698	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
 37699	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
 37700	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
 37701	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
@@ -15461,7 +15461,7 @@
 40999	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 41000	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 41001	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
-41002	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
+41002	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 41003	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 41004	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
 41005	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
@@ -16286,7 +16286,7 @@
 42086	deb Delta 62	D  P	US	GSFC	1968 Dec 15	-	O	0		0		0.0		0.0		0.0		-
 42087	deb Delta 62	D  P	US	GSFC	1968 Dec 15	-	O	0		0		0.0		0.0		0.0		-
 42088	deb Delta 62	D  P	US	GSFC	1968 Dec 15	-	O	0		0		0.0		0.0		0.0		-
-42089	deb Delta 62	D  P	US	GSFC	1968 Dec 15	-	O	0		0		0.0		0.0		0.0		-
+42089	deb Delta 62	D  P	US	GSFC	1968 Dec 15	-	OX	0		0		0.0		0.0		0.0		-
 42090	deb Delta 62	D  P	US	GSFC	1968 Dec 15	-	O	0		0		0.0		0.0		0.0		-
 42091	deb Delta 62	D  P	US	GSFC	1968 Dec 15	-	O	0		0		0.0		0.0		0.0		-
 42092	deb Delta 62	D  P	US	GSFC	1968 Dec 15	-	O	0		0		0.0		0.0		0.0		-
@@ -17920,7 +17920,7 @@
 44475	EDRS C	P   G	I-ESA	ESA	2019 Aug  6	-	O	3186		1700	?	3.0		2.5		20.8		Box+2 pan
 44476	Intelsat IS-39	P   G  O	US	INTELU	2019 Aug  6	-	O	6600		3000	?	8.0	?	6.0	?	26.1		Box + 2 panels
 44477	Ariane 5 L5109 ESC-D	R2	F	AESP	2019 Aug  6	-	O	5000	?	5000	?	7.0		5.5		7.0		Cyl
-44478	Sylda 5A	C  A	F	AESP	2019 Aug  6	-	O	440		440		5.5		4.5		5.5		Cyl
+44478	Sylda 5A	C  A	F	AESP	2019 Aug  6	2026 Nov 16	R	440		440		5.5		4.5		5.5		Cyl
 44479	Amos 17	P   G	IL	IAIS	2019 Aug  6	-	O	5500		2500	?	7.0	?	3.3	?	35.0	?	Box+2 pan
 44480	Falcon 9-075 Stage 2	R2	US	SPX	2019 Aug  6	-	O	4000	?	4000	?	12.6	?	3.6		12.6		Cyl
 44481	AEHF SV-5	P --G---	US	AFMCSW	2019 Aug  8	-	O	6200		4000	?	9.8		2.0	?	27.0		Box + 2 pan
@@ -18073,7 +18073,7 @@
 44668	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
 44669	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	OX	0		0		0.0		0.0		0.0		-
 44670	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
-44671	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
+44671	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	OX	0		0		0.0		0.0		0.0		-
 44672	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	OX	0		0		0.0		0.0		0.0		-
 44673	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
 44674	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
@@ -18145,7 +18145,7 @@
 44748	Starlink 1043	P      R  M	US	SPXS	2019 Nov 11	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 44751	Starlink 1046	P      R  M	US	SPXS	2019 Nov 11	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 44752	Starlink 1047	P      R  M	US	SPXS	2019 Nov 11	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-44753	Starlink 1048	P      R  M	US	SPXS	2019 Nov 11	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+44753	Starlink 1048	P      R  M	US	SPXS	2019 Nov 11	2026 Nov 29 0534?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 44754	Starlink 1049	P      R  M	US	SPXS	2019 Nov 11	2023 Oct 27 1847	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 44757	Starlink 1052	P      M  M	US	SPXS	2019 Nov 11	2025 Mar 16 1709	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 44758	Starlink 1053	P      R  M	US	SPXS	2019 Nov 11	2026 Apr  1 0620	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -19757,7 +19757,7 @@
 46855	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
 46856	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	OX	0		0		0.0		0.0		0.0		-
 46857	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
-46858	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
+46858	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	OX	0		0		0.0		0.0		0.0		-
 46859	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	OX	0		0		0.0		0.0		0.0		-
 46860	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
 46861	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	OX	0		0		0.0		0.0		0.0		-
@@ -19895,7 +19895,7 @@
 47031	deb FY-1C *	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
 47032	deb FY-1C *	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
 47033	deb FY-1C *	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
-47034	deb FY-1C *	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
+47034	deb FY-1C *	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 47035	deb FY-1C *	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 47036	deb FY-1C *	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 47037	deb FY-1C *	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
@@ -21188,7 +21188,7 @@
 48546	deb CZ-3B Y21	D  P	CN	CASC	2011 Dec 19	-	O	0		0		0.0		0.0		0.0		-
 48547	deb CZ-3C Y6	D  P	CN	CASC	2012 Feb 24	-	O	0		0		0.0		0.0		0.0		-
 48548	deb CZ-3C Y6	D  P	CN	CASC	2012 Feb 24	-	O	0		0		0.0		0.0		0.0		-
-48549	deb CZ-3C Y6	D  P	CN	CASC	2012 Feb 24	-	O	0		0		0.0		0.0		0.0		-
+48549	deb CZ-3C Y6	D  P	CN	CASC	2012 Feb 24	-	OX	0		0		0.0		0.0		0.0		-
 48550	deb CZ-3C Y6	D  P	CN	CASC	2012 Feb 24	-	O	0		0		0.0		0.0		0.0		-
 48551	deb H-2A F40 Adapter C?	D  I	J	JAXA	2018 Oct 29	-	O	0		0		0.0		0.0		0.0		-
 48553	Starlink 2063	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -22203,7 +22203,7 @@
 49955	deb Satcom 3	D  P	US	RCA	1979 Dec  7	-	O	0		0		0.0		0.0		0.0		-
 49956	deb Satcom 3	D  P	US	RCA	1979 Dec  7	-	O	0		0		0.0		0.0		0.0		-
 49957	deb Satcom 3	D  P	US	RCA	1979 Dec  7	-	O	0		0		0.0		0.0		0.0		-
-49958	deb Satcom 3	D  P	US	RCA	1979 Dec  7	-	O	0		0		0.0		0.0		0.0		-
+49958	deb Satcom 3	D  P	US	RCA	1979 Dec  7	-	OX	0		0		0.0		0.0		0.0		-
 49959	deb Satcom 3	D  P	US	RCA	1979 Dec  7	-	O	0		0		0.0		0.0		0.0		-
 49960	deb Satcom 3	D  P	US	RCA	1979 Dec  7	-	OX	0		0		0.0		0.0		0.0		-
 49961	Shi Jian 6/5B	P	CN	CASC	2021 Dec 10	-	O	1000	?	1000	?	1.4		1.4		8.6		Box + 2 Pan
@@ -24280,7 +24280,7 @@
 53506	Starlink 4437	P      R  M	US	SPXS	2022 Aug 12	2026 Aug 25 1038	R	300		275	?	0.2	?	2.8		9.0	?	Box + pan
 53507	Starlink 4444	P      R  M	US	SPXS	2022 Aug 12	2025 May 22 2342	R	300		275	?	0.2	?	2.8		9.0	?	Box + pan
 53508	Starlink 4443	P      L  M	US	SPXS	2022 Aug 12	-	O	300		275	?	0.2	?	2.8		9.0	?	Box + pan
-53509	Starlink 4402	P      L  M	US	SPXS	2022 Aug 12	-	O	300		275	?	0.2	?	2.8		9.0	?	Box + pan
+53509	Starlink 4402	P      R  M	US	SPXS	2022 Aug 12	2026 Nov 30 1132	R	300		275	?	0.2	?	2.8		9.0	?	Box + pan
 53510	Starlink 4441	P      R  M	US	SPXS	2022 Aug 12	2025 Apr 13 1826	R	300		275	?	0.2	?	2.8		9.0	?	Box + pan
 53515	deb Centaur AV-049	D  P	US	ULAL	2014 Sep 17	-	OX	0		0		0.0		0.0		0.0		-
 53516	deb Centaur AV-049	D  P	US	ULAL	2014 Sep 17	-	O	0		0		0.0		0.0		0.0		-
@@ -24422,7 +24422,7 @@
 53664	Starlink 4471	P      L  M	US	SPXS	2022 Aug 31	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53665	Starlink 4334	P      R  M	US	SPXS	2022 Aug 31	2026 Nov 18 1854	R	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53666	Starlink 4449	P      R  M	US	SPXS	2022 Aug 31	2025 May  1	R	300		290	?	0.2	?	2.8		9.0	?	Box + pan
-53667	Starlink 4406	P      L  M	US	SPXS	2022 Aug 31	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
+53667	Starlink 4406	P      R  M	US	SPXS	2022 Aug 31	2026 Nov 30 0554	R	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53668	Starlink 4458	P      R  M	US	SPXS	2022 Aug 31	2026 Nov 17 1630?	R	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53669	Starlink 4464	P      R  M	US	SPXS	2022 Aug 31	2026 Oct 11 1208	R	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53670	Starlink 4459	P      L  M	US	SPXS	2022 Aug 31	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
@@ -27817,7 +27817,7 @@
 57283	deb Kosmos-1408	D  W	SU	ROSK	1982 Sep 16	2024 Nov 27	R	0		0		0.0		0.0		0.0		-
 57284	deb Kosmos-1408	D  W	SU	ROSK	1982 Sep 16	2024 Jan 21	R	0		0		0.0		0.0		0.0		-
 57285	deb Kosmos-1408	D  W	SU	ROSK	1982 Sep 16	2024 Jun 30	R	0		0		0.0		0.0		0.0		-
-57286	deb Kosmos-1408	D  W	SU	ROSK	1982 Sep 16	-	O	0		0		0.0		0.0		0.0		-
+57286	deb Kosmos-1408	D  W	SU	ROSK	1982 Sep 16	-	OX	0		0		0.0		0.0		0.0		-
 57287	deb Kosmos-1408	D  W	SU	ROSK	1982 Sep 16	2023 Jun 12	R	0		0		0.0		0.0		0.0		-
 57288	Xingwang Jishu SW 01-01	P        bM	CN	ZXW	2023 Jul  9	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
 57289	Xingwang Jishu SW 01-02	P        mM	CN	ZXW	2023 Jul  9	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
@@ -27825,7 +27825,7 @@
 57291	Starlink 30239	P      R  M	US	SPXS	2023 Jul 10	2026 Nov  2 1542	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57292	Starlink 30210	P      R  M	US	SPXS	2023 Jul 10	2026 Mar  7 2323	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57293	Starlink 30202	P      M  M	US	SPXS	2023 Jul 10	2024 Sep 17 1800	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
-57294	Starlink 30235	P      L  M	US	SPXS	2023 Jul 10	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
+57294	Starlink 30235	P      R  M	US	SPXS	2023 Jul 10	2026 Nov 27 2012	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57295	Starlink 30206	P      R  M	US	SPXS	2023 Jul 10	2025 Jun  4 0111	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57296	Starlink 30238	P      R  M	US	SPXS	2023 Jul 10	2026 Feb 25 0937	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57297	Starlink 30234	P      R  M	US	SPXS	2023 Jul 10	2025 Nov  9 0158	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
@@ -28007,7 +28007,7 @@
 57478	Starlink 30167	P      F rM	US	SPXS	2023 Jul 28	2023 Sep  6 2326	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57479	Jupiter 3	P   G	US	EHNS/ECHOC	2023 Jul 29	-	O	9200	?	5817	?	7.9		3.0	?	38.7		Box + 2 pan
 57480	Falcon Heavy-007 Stage 2	R2	US	SPX	2023 Jul 29	-	O	4000	?	4000	?	12.6	?	3.6		12.6		Cyl
-57481	DS-SAR	P	SG	DSTA/STELEC	2023 Jul 30	-	OX	352		352	?	2.0	?	2.0	?	2.0	?	Box+2 pan+ dish
+57481	DS-SAR	P	SG	DSTA/STELEC	2023 Jul 30	-	O	352		352	?	2.0	?	2.0	?	2.0	?	Box+2 pan+ dish
 57482	VELOX-AM	P	SG	NTU	2023 Jul 30	-	OX	23		23		0.3		0.3		0.9		Box+2 pan
 57483	ORB-12 STRIDER	P	SG	ALIENA	2023 Jul 30	-	OX	13		13		0.3		0.2		0.3		Box+2 pan
 57484	SCOOB-II	P	SG	NTU	2023 Jul 30	-	OX	4		4		0.3		0.1		0.3		Box
@@ -33156,7 +33156,7 @@
 62754	Starlink 32740	P      O  M	US	SPXS	2025 Jan 21	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 62755	Starlink 32745	P      O  M	US	SPXS	2025 Jan 21	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 62756	USA 485	P      D cM	US	NROC	2025 Jan 21	2026 Nov 25 1503	R	800		750	?	0.3	?	4.1		29.0	?	Box + pan
-62757	USA 486	P      D cM	US	NROC	2025 Jan 21	-	O	800		750	?	0.3	?	4.1		29.0	?	Box + pan
+62757	USA 486	P      D cM	US	NROC	2025 Jan 21	2026 Nov 29 0013	R	800		750	?	0.3	?	4.1		29.0	?	Box + pan
 62758	Starlink 33596	P      O  M	US	SPXS	2025 Jan 21	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 62759	Starlink 33589	P      O  M	US	SPXS	2025 Jan 21	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 62760	Starlink 33575	P      O  M	US	SPXS	2025 Jan 21	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan

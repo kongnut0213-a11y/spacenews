@@ -1,5 +1,5 @@
 #Satcat	Name	Type	State	Owner	LDate	DDate	Status	Mass	MassFlag	DryMass	DryFlag	Length	LFlag	Diameter	DFlag	Span	SpanFlag	Shape
-# Updated 2026 Dec  3 0002:40
+# Updated 2026 Dec  4 0103:51
 00005	Vanguard I	P	US	NRL	1958 Mar 17	-	O	2		2		0.1		0.1		0.1		Sphere
 00011	Vanguard II	P	US	BSC	1959 Feb 17	-	O	10		10		0.5		0.5		0.5		Sphere
 00012	Vanguard SLV-4 Stage 3	R3	US	BSC	1959 Feb 17	-	O	195		22		1.5		0.7		1.5		Cyl
@@ -24398,7 +24398,7 @@
 53636	Starlink 4586	P      O  M	US	SPXS	2022 Aug 28	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53637	Starlink 4396	P      O  M	US	SPXS	2022 Aug 28	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53638	Starlink 4594	P      O  M	US	SPXS	2022 Aug 28	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
-53639	Starlink 4422	P      L  M	US	SPXS	2022 Aug 28	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
+53639	Starlink 4422	P      R  M	US	SPXS	2022 Aug 28	2026 Dec  3 0448	R	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53640	Starlink 4597	P      O  M	US	SPXS	2022 Aug 28	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53641	Starlink 4588	P      L  M	US	SPXS	2022 Aug 28	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53646	deb H-2A F40 Adapter D	D  I	J	JAXA	2018 Oct 29	2025 Feb 12	R	0		0		0.0		0.0		0.0		-
@@ -30692,7 +30692,7 @@
 60206	R5-S4	P	US	JSC	2024 Jul  4	-	O	7.440		7		0.3		0.1		0.3		Box
 60207	R5-S2	P	US	JSC	2024 Jul  4	-	O	7.260		7		0.3		0.1		0.3		Box
 60208	TechEdSat-11	P	US	ARC/SJSU	2024 Jul  4	2026 Feb 15	R	10	?	10		0.4		0.1		2.0		Box+sail
-60209	MESAT-1	P	US	UME	2024 Jul  4	-	O	3		3		0.3		0.1		0.3		Box
+60209	MESAT-1	P	US	UME	2024 Jul  4	2026 Nov 30	R	3		3		0.3		0.1		0.3		Box
 60210	Alpha FLTA005 Stage 2	R2	US	FFLY	2024 Jul  4	-	O	909		909		5.8		1.8		5.8		Cyl
 60211	Tianhui-5 2-01	P	CN	GCDX	2024 Jul  4	-	O	1000	?	1000	?	2.0	?	2.0	?	14.0	?	Box + 2 Pan
 60212	Tianhui-5 2-02	P	CN	GCDX	2024 Jul  4	-	O	1000	?	1000	?	2.0	?	2.0	?	14.0	?	Box + 2 Pan
@@ -30727,7 +30727,7 @@
 60243	Robusta-3A	P	F	MONTP	2024 Jul  9	-	O	5		5		0.3		0.1		0.7		Box+ 4 pan
 60244	Starlink 11214	P      F mM	US	SPXS	2024 Jul 12	2024 Jul 16 1444?	R	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 60245	Starlink 11202	P      F mM	US	SPXS	2024 Jul 12	2024 Jul 20 1545?	R	960		910	?	0.3	?	4.1		29.0	?	Box + pan
-60246	CATSAT	P	US	UAZ	2024 Jul  4	-	O	12	?	12	?	0.3		0.1		0.8		Box+panel+sphere
+60246	CATSAT	P	US	UAZ	2024 Jul  4	2026 Nov 30	R	12	?	12	?	0.3		0.1		0.8		Box+panel+sphere
 60247	deb Ariane V107?	D  J	F	CNES	1998 Mar 24	2024 Nov  6	R	0		0		0.0		0.0		0.0		-
 60248	deb Ariane V107?	D  J	F	CNES	1998 Mar 24	2025 Feb 28	R	0		0		0.0		0.0		0.0		-
 60249	Gao Fen 11-05	P	CN	YWZB	2024 Jul 19	-	O	3000	?	3000	?	2.0	?	2.0	?	8.0	?	Box + 2 Pan
@@ -30990,7 +30990,7 @@
 60507	Tanager 1	P	US	PLAN	2024 Aug 16	-	O	150	?	140	?	2.3		0.6		3.0	?	Box+2 pan
 60508	EagleEye	P	PL	CREO	2024 Aug 16	2026 Sep 23	R	55		55		0.9		0.5		1.5		Box + 2 pan
 60509	Flock 4be-29	P      O	US	PLAN	2024 Aug 16	-	O	5.700		5.700		0.3		0.1		0.3		Box+2 pan
-60511	Flock 4be-2	P      O	US	PLAN	2024 Aug 16	-	O	5.700		5.700		0.3		0.1		0.3		Box+2 pan
+60511	Flock 4be-2	P      O	US	PLAN	2024 Aug 16	2026 Nov 30	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 60512	Flock 4be-13	P      O	US	PLAN	2024 Aug 16	-	O	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 60513	Flock 4be-27	P      O	US	PLAN	2024 Aug 16	-	O	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 60514	Flock 4be-9	P      O	US	PLAN	2024 Aug 16	-	O	5.700		5.700		0.3		0.1		0.3		Box+2 pan
@@ -31089,7 +31089,7 @@
 60607	CZ-7A Y9 Stage 3	R3	CN	CASC	2024 Aug 22	2025 Jan  1	R	8400	?	2800	?	12.4		3.0		12.4		Cyl
 60608	deb Kosmos-2499	D  P	RU	TSKHM	2014 May 23	-	O	0		0		0.0		0.0		0.0		-
 60609	deb Kosmos-2499	D  P	RU	TSKHM	2014 May 23	-	O	0		0		0.0		0.0		0.0		-
-60610	deb Kosmos-2499	D  P	RU	TSKHM	2014 May 23	-	O	0		0		0.0		0.0		0.0		-
+60610	deb Kosmos-2499	D  P	RU	TSKHM	2014 May 23	2026 Nov 26	R	0		0		0.0		0.0		0.0		-
 60611	deb Kosmos-2499	D  P	RU	TSKHM	2014 May 23	-	O	0		0		0.0		0.0		0.0		-
 60612	deb Kosmos-2499	D  P	RU	TSKHM	2014 May 23	-	O	0		0		0.0		0.0		0.0		-
 60613	deb Kosmos-2499	D  P	RU	TSKHM	2014 May 23	-	O	0		0		0.0		0.0		0.0		-
@@ -31259,7 +31259,7 @@
 60783	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	-	O	0		0		0.0		0.0		0.0		-
 60784	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	-	O	0		0		0.0		0.0		0.0		-
 60785	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	-	O	0		0		0.0		0.0		0.0		-
-60786	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	-	O	0		0		0.0		0.0		0.0		-
+60786	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	2026 Nov 30	R	0		0		0.0		0.0		0.0		-
 60787	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	-	O	0		0		0.0		0.0		0.0		-
 60788	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	-	O	0		0		0.0		0.0		0.0		-
 60789	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	2025 Feb 28	R	0		0		0.0		0.0		0.0		-
@@ -38959,7 +38959,7 @@
 68686	Starlink 37213	P      O  M	US	SPXS	2026 Apr 11	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 68687	Xingwang Jishu SW 08-01	P      O  M	CN	ZXW	2026 Apr 11	-	O	1000	?	1000	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
 68688	deb JL-3	C  A    ?	CN	CZHJ	2026 Apr 11	-	O	0		0		0.0		0.0		0.0		-
-68689	S.S. Steven R. Nagel	PP-H-V-	US	NGIS	2026 Apr 11	2026 Apr 13 1720	GRP	2474		2474		6.4		2.9		10.5		Cyl+ 2 pan
+68689	S.S. Steven R. Nagel	PP-H-V-	US	NGIS	2026 Apr 11	2026 Apr 13 1720	GRP	3290	?	3290	?	7.9		3.0		10.5		Cyl+ 2 pan
 68690	Jielong-3 Y11 Stage 4	R4	CN	CZHJ	2026 Apr 11	-	O	500	?	500		1.5		1.5		1.5		Cyl
 68699	Starlink 37358	P      O  M	US	SPXS	2026 Apr 14	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 68700	Starlink 37334	P      O  M	US	SPXS	2026 Apr 14	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan

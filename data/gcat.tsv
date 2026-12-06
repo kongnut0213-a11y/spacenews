@@ -1,5 +1,5 @@
 #Satcat	Name	Type	State	Owner	LDate	DDate	Status	Mass	MassFlag	DryMass	DryFlag	Length	LFlag	Diameter	DFlag	Span	SpanFlag	Shape
-# Updated 2026 Dec  4 0103:51
+# Updated 2026 Dec  5 2333:41
 00005	Vanguard I	P	US	NRL	1958 Mar 17	-	O	2		2		0.1		0.1		0.1		Sphere
 00011	Vanguard II	P	US	BSC	1959 Feb 17	-	O	10		10		0.5		0.5		0.5		Sphere
 00012	Vanguard SLV-4 Stage 3	R3	US	BSC	1959 Feb 17	-	O	195		22		1.5		0.7		1.5		Cyl
@@ -21193,7 +21193,7 @@
 48551	deb H-2A F40 Adapter C?	D  I	J	JAXA	2018 Oct 29	-	O	0		0		0.0		0.0		0.0		-
 48553	Starlink 2063	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48554	Starlink 2139	P      L  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-48555	Starlink 2145	P      L  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+48555	Starlink 2145	P      R  M	US	SPXS	2021 May 15	2026 Dec  5 0553	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48556	Starlink 2151	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48557	Starlink 2155	P      L  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48558	Starlink 2166	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -21232,7 +21232,7 @@
 48593	Starlink 2250	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48594	Starlink 2251	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48595	Starlink 2252	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-48596	Starlink 2253	P      L  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+48596	Starlink 2253	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48597	Starlink 2255	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48598	Starlink 2256	P      R+ M	US	SPXS	2021 May 15	2024 May  4 1347	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48599	Starlink 2274	P      R+ M	US	SPXS	2021 May 15	2024 May 14 1341	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -28801,7 +28801,7 @@
 58279	Flock 4q-8	P	US	PLAN	2023 Nov 11	2025 Feb 25	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 58280	Flock 4q-28	P	US	PLAN	2023 Nov 11	-	O	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 58281	Aether 1	P	CA	KEPLER	2023 Nov 11	2026 Jun 19 1106?	R	125		125		0.5		0.5		2.0	?	Box + 2 pan
-58282	Flock 4q-27	P	US	PLAN	2023 Nov 11	-	O	5.700		5.700		0.3		0.1		0.3		Box+2 pan
+58282	Flock 4q-27	P	US	PLAN	2023 Nov 11	2026 Nov 30	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 58283	Flock 4q-17	P	US	PLAN	2023 Nov 11	2026 Apr 30	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 58284	Flock 4q-26	P	US	PLAN	2023 Nov 11	2026 Sep  2	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 58285	Flock 4q-31	P	US	PLAN	2023 Nov 11	2026 Oct  8	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
@@ -30077,7 +30077,7 @@
 59583	Starlink 31697	P      O  M	US	SPXS	2024 Apr 23	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 59584	Starlink 31662	P      O  M	US	SPXS	2024 Apr 23	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 59585	Starlink 31702	P      O  M	US	SPXS	2024 Apr 23	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
-59586	Starlink 31704	P      R rM	US	SPXS	2024 Apr 23	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
+59586	Starlink 31704	P      R rM	US	SPXS	2024 Apr 23	2026 Dec  5 0816	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 59587	Neonsat-1	P	KR	KAIST	2024 Apr 23	-	O	100	?	100	?	1.0	?	0.5	?	1.0	?	Box+Cyl+ 4 pan
 59588	ACS3	P	US	ARC	2024 Apr 23	-	O	16.100		16.100		0.3		0.2		12.7		Box+sail
 59589	Electron 47 Stage 2	R2	NZ	RLABN	2024 Apr 23	2024 Apr 29 0600?	R	250	?	250	?	2.4		1.2		2.4		Cyl

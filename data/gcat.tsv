@@ -1,5 +1,5 @@
 #Satcat	Name	Type	State	Owner	LDate	DDate	Status	Mass	MassFlag	DryMass	DryFlag	Length	LFlag	Diameter	DFlag	Span	SpanFlag	Shape
-# Updated 2026 Dec  6 1020:48
+# Updated 2026 Dec  8 0124:43
 00005	Vanguard I	P	US	NRL	1958 Mar 17	-	O	2		2		0.1		0.1		0.1		Sphere
 00011	Vanguard II	P	US	BSC	1959 Feb 17	-	O	10		10		0.5		0.5		0.5		Sphere
 00012	Vanguard SLV-4 Stage 3	R3	US	BSC	1959 Feb 17	-	O	195		22		1.5		0.7		1.5		Cyl
@@ -13530,7 +13530,7 @@
 38245	Al Yah 2	P   G	UAE	ALYAH	2012 Apr 23	-	O	6050	?	3000	?	5.5		2.1		30.4		Box + 2 Pan
 38246	Briz-M DTB	C  M	RU	KHRR	2012 Apr 23	-	O	11900	?	1000		2.1		4.0		4.0		Torus
 38247	Briz-M No. 99529	R4	RU	KHRR	2012 Apr 23	-	O	7500	?	1600		2.6		2.5		2.6		Cyl
-38248	RISAT-1	P	IN	ISRO	2012 Apr 26	-	O	1858		1805		3.9		2.0		11.7	?	Box + Hex Box+3 pan
+38248	RISAT-1	P	IN	ISRO	2012 Apr 26	2026 Dec  5 2326	R	1858		1805		3.9		2.0		11.7	?	Box + Hex Box+3 pan
 38250	Beidou DW 12	P      O	CN	CNSA	2012 Apr 29	-	O	2300		1300		3.0	?	1.7	?	18.0	?	Box + 2 Pan
 38251	Beidou DW 13	P      O	CN	CNSA	2012 Apr 29	-	O	2300		1300		3.0	?	1.7	?	18.0	?	Box + 2 Pan
 38254	AEHF SV-2	P --G---c	US	AFMCSW	2012 May  4	-	O	6200		4000	?	9.8		2.0	?	27.0		Box + 2 pan
@@ -21208,8 +21208,8 @@
 48568	Starlink 2217	P      L  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48569	Starlink 2219	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48570	Starlink 2220	P      R  M	US	SPXS	2021 May 15	2026 Jun 27 1959?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-48571	Starlink 2221	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-48572	Starlink 2222	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+48571	Starlink 2221	P      R  M	US	SPXS	2021 May 15	2026 Dec  6 0235	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+48572	Starlink 2222	P      R  M	US	SPXS	2021 May 15	2026 Dec  5 2117	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48573	Starlink 2224	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48574	Starlink 2225	P      L  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48575	Starlink 2227	P      L  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan

@@ -1,5 +1,5 @@
 #Satcat	Name	Type	State	Owner	LDate	DDate	Status	Mass	MassFlag	DryMass	DryFlag	Length	LFlag	Diameter	DFlag	Span	SpanFlag	Shape
-# Updated 2026 Dec  8 0124:43
+# Updated 2026 Dec 10 0055:10
 00005	Vanguard I	P	US	NRL	1958 Mar 17	-	O	2		2		0.1		0.1		0.1		Sphere
 00011	Vanguard II	P	US	BSC	1959 Feb 17	-	O	10		10		0.5		0.5		0.5		Sphere
 00012	Vanguard SLV-4 Stage 3	R3	US	BSC	1959 Feb 17	-	O	195		22		1.5		0.7		1.5		Cyl
@@ -9921,7 +9921,7 @@
 31628	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 31629	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 31630	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
-31631	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
+31631	deb FY-1C	D  W	CN	CASC	1999 May 10	2026 Oct 20	R	0		0		0.0		0.0		0.0		-
 31632	deb FY-1C	D  W	CN	CASC	1999 May 10	2024 Mar 26	R	0		0		0.0		0.0		0.0		-
 31633	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 31634	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
@@ -16029,7 +16029,7 @@
 41706	deb NOAA 16	D  B	US	NOAA	2000 Sep 21	-	O	0		0		0.0		0.0		0.0		-
 41707	deb NOAA 16	D  B	US	NOAA	2000 Sep 21	-	O	0		0		0.0		0.0		0.0		-
 41708	deb NOAA 16	D  B	US	NOAA	2000 Sep 21	-	O	0		0		0.0		0.0		0.0		-
-41709	deb NOAA 16	D  B	US	NOAA	2000 Sep 21	-	O	0		0		0.0		0.0		0.0		-
+41709	deb NOAA 16	D  B	US	NOAA	2000 Sep 21	2026 Oct 19	R	0		0		0.0		0.0		0.0		-
 41710	deb NOAA 16	D  B	US	NOAA	2000 Sep 21	-	O	0		0		0.0		0.0		0.0		-
 41711	deb NOAA 16	D  B	US	NOAA	2000 Sep 21	-	O	0		0		0.0		0.0		0.0		-
 41712	deb NOAA 16	D  B	US	NOAA	2000 Sep 21	-	O	0		0		0.0		0.0		0.0		-
@@ -16913,7 +16913,7 @@
 42793	CICERO-6	P	US	GEOOPT	2017 Jun 23	2024 Jun 11	R	8		8		0.3		0.2		0.3		Box
 42794	D-SAT	P	I	DORBIT	2017 Jun 23	-	O	4.500		4.200		0.3		0.1		0.3		Box
 42795	PACSCISAT	P	US	PACSCI	2017 Jun 23	2023 Mar 14	R	4		4		0.3		0.1		0.3		Box
-42801	BulgariaSat-1	P   G	BGN	BGSAT	2017 Jun 23	-	O	4000	?	3000	?	5.6	?	2.8	?	31.0	?	Box+2 panels
+42801	BulgariaSat-1	P   G	BG	BGSAT	2017 Jun 23	-	O	4000	?	3000	?	5.6	?	2.8	?	31.0	?	Box+2 panels
 42803	Iridium Next SV113	P      O	US	IRIDS	2017 Jun 25	-	O	860		700		3.1		1.5		9.4		Half Hex Prism+2 pan
 42804	Iridium Next SV123	P      O	US	IRIDS	2017 Jun 25	-	O	860		700		3.1		1.5		9.4		Half Hex Prism+2 pan
 42805	Iridium Next SV120	P      O	US	IRIDS	2017 Jun 25	-	O	860		700		3.1		1.5		9.4		Half Hex Prism+2 pan
@@ -18304,7 +18304,7 @@
 44956	Starlink 1070	P      R+ M	US	SPXS	2020 Jan  7	2023 Dec 22 0339	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 44957	Starlink 1074	P      R  M	US	SPXS	2020 Jan  7	2023 Sep 29 2100?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 44959	Starlink 1076	P      R  M	US	SPXS	2020 Jan  7	2025 Mar 22 1745	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-44961	Starlink 1080	P      R  M	US	SPXS	2020 Jan  7	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+44961	Starlink 1080	P      R  M	US	SPXS	2020 Jan  7	2026 Dec  9 0150?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 44963	Starlink 1085	P      M  M	US	SPXS	2020 Jan  7	2023 Apr  4 0012	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 44964	Starlink 1086	P      R  M	US	SPXS	2020 Jan  7	2024 Feb  2 1644	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 44966	Starlink 1088	P      M+ M	US	SPXS	2020 Jan  7	2025 Apr 21 1722	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -18621,7 +18621,7 @@
 45366	Starlink 1262	P      L  M	US	SPXS	2020 Mar 18	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45367	Starlink 1273	P      R  M	US	SPXS	2020 Mar 18	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45368	Starlink 1276	P      M  M	US	SPXS	2020 Mar 18	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-45369	Starlink 1277	P      R  M	US	SPXS	2020 Mar 18	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+45369	Starlink 1277	P      R  M	US	SPXS	2020 Mar 18	2026 Dec  8 1649	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45370	Starlink 1281	P      L  M	US	SPXS	2020 Mar 18	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45371	Starlink 1287	P      R+ M	US	SPXS	2020 Mar 18	2024 Aug 17	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45372	Starlink 1288	P      R+ M	US	SPXS	2020 Mar 18	2024 Sep  7 1300?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -19648,7 +19648,7 @@
 46715	Starlink 1817	P      R  M	US	SPXS	2020 Oct 18	2026 Jul 18 2233?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 46716	Starlink 1818	P      R  M	US	SPXS	2020 Oct 18	2025 Jun 24 0920?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 46717	Starlink 1820	P      R  M	US	SPXS	2020 Oct 18	2026 Apr  5 0452	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-46718	Starlink 1821	P      R  M	US	SPXS	2020 Oct 18	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+46718	Starlink 1821	P      R  M	US	SPXS	2020 Oct 18	2026 Dec  8 2307?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 46719	Starlink 1822	P      R  M	US	SPXS	2020 Oct 18	2025 Sep  3 0312	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 46722	Starlink 1825	P      R  M	US	SPXS	2020 Oct 18	2024 May 31 1700?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 46723	Starlink 1826	P      R  M	US	SPXS	2020 Oct 18	2026 Aug  5 2202	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -20486,7 +20486,7 @@
 47733	Starlink 2143	P      L  M	US	SPXS	2021 Mar  4	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 47734	Starlink 2144	P      L  M	US	SPXS	2021 Mar  4	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 47735	Starlink 2146	P      R  M	US	SPXS	2021 Mar  4	2025 Jul 26 0407	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-47736	Starlink 2147	P      L  M	US	SPXS	2021 Mar  4	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+47736	Starlink 2147	P      R  M	US	SPXS	2021 Mar  4	2026 Dec  8 1340?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 47737	Starlink 2148	P      R+ M	US	SPXS	2021 Mar  4	2024 Jul 26 2100?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 47738	Starlink 2149	P      R  M	US	SPXS	2021 Mar  4	2024 Apr 12 0500?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 47739	Starlink 2150	P      L  M	US	SPXS	2021 Mar  4	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -20524,7 +20524,7 @@
 47775	Starlink 2198	P      R  M	US	SPXS	2021 Mar  4	2025 Jan 20 1730?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 47776	Starlink 2209	P      R  M	US	SPXS	2021 Mar  4	2026 Sep  1 0339	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 47777	Starlink 2210	P      R  M	US	SPXS	2021 Mar  4	2025 Jul 10 0021	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-47778	Starlink 2211	P      L mM	US	SPXS	2021 Mar  4	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+47778	Starlink 2211	P      R mM	US	SPXS	2021 Mar  4	2026 Dec  9 0520?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 47779	Starlink 2212	P      M  M	US	SPXS	2021 Mar  4	2023 Sep 25 0310?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 47780	Starlink 2213	P      L  M	US	SPXS	2021 Mar  4	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 47781	Starlink 2223	P      R  M	US	SPXS	2021 Mar  4	2025 Feb  5 0704	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -20933,7 +20933,7 @@
 48272	NorSat-3	P	N	STATS	2021 Apr 29	-	O	15		15		0.4		0.2		0.4		Box
 48273	Lemur-2-SpecialK	P	US	SPIRE	2021 Apr 29	2026 Aug 21	R	4.600		4.600		0.3		0.1		0.3		Box+2 pan
 48274	Tianhe	PPTH-MU	CN	CMSEO	2021 Apr 29	-	O	21500		20838	?	16.6		4.2		30.0		Step Cyl + 2 Pan
-48276	Starlink 2567	P      T  M	US	SPXS	2021 Apr 29	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+48276	Starlink 2567	P      L  M	US	SPXS	2021 Apr 29	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48277	Starlink 2569	P      L  M	US	SPXS	2021 Apr 29	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48278	Starlink 2543	P      L  M	US	SPXS	2021 Apr 29	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48279	Starlink 2580	P      R  M	US	SPXS	2021 Apr 29	2025 Apr 17?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -21194,7 +21194,7 @@
 48553	Starlink 2063	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48554	Starlink 2139	P      L  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48555	Starlink 2145	P      R  M	US	SPXS	2021 May 15	2026 Dec  5 0553	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-48556	Starlink 2151	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+48556	Starlink 2151	P      R  M	US	SPXS	2021 May 15	2026 Dec  9 1107	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48557	Starlink 2155	P      L  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48558	Starlink 2166	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48559	Starlink 2167	P      R+ M	US	SPXS	2021 May 15	2024 May 24 0518	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -21220,7 +21220,7 @@
 48580	Starlink 2234	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48581	Starlink 2235	P      L  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48582	Starlink 2236	P      R  M	US	SPXS	2021 May 15	2026 Oct 26 1303	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-48583	Starlink 2237	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+48583	Starlink 2237	P      R  M	US	SPXS	2021 May 15	2026 Dec  8?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48584	Starlink 2238	P      R  M	US	SPXS	2021 May 15	2026 Apr 30 1733	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48585	Starlink 2240	P      R  M	US	SPXS	2021 May 15	2025 Jan  1 1927	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48586	Starlink 2241	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -21229,11 +21229,11 @@
 48589	Starlink 2245	P      L  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48591	Starlink 2248	P      R+ M	US	SPXS	2021 May 15	2024 May 22 1500?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48592	Starlink 2249	P      R  M	US	SPXS	2021 May 15	2026 May 25 0012	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-48593	Starlink 2250	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+48593	Starlink 2250	P      R  M	US	SPXS	2021 May 15	2026 Dec  9 1154	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48594	Starlink 2251	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-48595	Starlink 2252	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+48595	Starlink 2252	P      R  M	US	SPXS	2021 May 15	2026 Dec  6 2211	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48596	Starlink 2253	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-48597	Starlink 2255	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+48597	Starlink 2255	P      R  M	US	SPXS	2021 May 15	2026 Dec  9 0925?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48598	Starlink 2256	P      R+ M	US	SPXS	2021 May 15	2024 May  4 1347	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48599	Starlink 2274	P      R+ M	US	SPXS	2021 May 15	2024 May 14 1341	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48600	Starlink 2275	P      R  M	US	SPXS	2021 May 15	2025 May 27 1129	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -21567,7 +21567,7 @@
 48961	Astrocast-0202	P        c	CH	ACAST	2021 Jun 30	2025 May  8	R	5		5		0.3		0.1		0.3		Box
 48962	Ghalib	P        c	UAE	MARINT	2021 Jun 30	2024 Apr 13?	R	2		2		0.2		0.1		0.2		Box
 48963	NAPA-2	P        c	T	RTAF	2021 Jun 30	2026 Jul  5	R	10		10		0.3		0.2		0.3		Box
-48964	SPARTAN	P        c	BGN	ENDUR	2021 Jun 30	2026 Sep 26	R	10	?	10	?	0.3		0.2		0.3		Box+2 pan
+48964	SPARTAN	P        c	BG	ENDUR	2021 Jun 30	2026 Sep 26	R	10	?	10	?	0.3		0.2		0.3		Box+2 pan
 48965	W-Cube	P        c	FI	REAKT	2021 Jun 30	2025 Oct  1	R	5		5		0.3		0.1		0.3		Box
 48966	Neptuno	P        c	E	ELDEC	2021 Jun 30	2024 Aug 15	R	4	?	4	?	0.3		0.1		0.5		Box
 48967	OneWeb SL0249	P      O cM	UK	ONEWEBN	2021 Jul  1	-	O	148		140	?	1.3		1.0		5.0	?	Trapezoid+2 pan
@@ -21971,7 +21971,7 @@
 49439	Starlink 3108	P      R+ M	US	SPXS	2021 Nov 13	2024 May 16 1813	R	290		270	?	0.2	?	2.8		9.0	?	Box + pan
 49440	Starlink 3105	P      O  M	US	SPXS	2021 Nov 13	-	O	290		270	?	0.2	?	2.8		9.0	?	Box + pan
 49441	Starlink 3128	P      O  M	US	SPXS	2021 Nov 13	-	O	290		270	?	0.2	?	2.8		9.0	?	Box + pan
-49442	Starlink 3098	P      L  M	US	SPXS	2021 Nov 13	-	O	290		270	?	0.2	?	2.8		9.0	?	Box + pan
+49442	Starlink 3098	P      R  M	US	SPXS	2021 Nov 13	2026 Dec  8 1400?	R	290		270	?	0.2	?	2.8		9.0	?	Box + pan
 49443	Starlink 3136	P      T  M	US	SPXS	2021 Nov 13	-	O	290		270	?	0.2	?	2.8		9.0	?	Box + pan
 49444	Starlink 3126	P      L  M	US	SPXS	2021 Nov 13	-	O	290		270	?	0.2	?	2.8		9.0	?	Box + pan
 49445	Starlink 3122	P      L  M	US	SPXS	2021 Nov 13	-	O	290		270	?	0.2	?	2.8		9.0	?	Box + pan
@@ -22656,7 +22656,7 @@
 51101	LauncherOne R05 Stage 2	R2	US	VORB	2022 Jan 13	2023 Oct  4 2330?	R	200	?	200	?	3.4		1.5		1.5		Cyl
 51102	Shiyan 13	P	CN	CAS?	2022 Jan 17	-	O	500	?	500	?	2.0	?	1.0	?	3.0	?	Box+pan
 51103	CZ-2D Y70 Stage 2	R2-----	CN	CASC	2022 Jan 17	-	O	4006		4006		8.0		3.3		8.0		Cyl
-51104	Starlink 3366	P      O  M	US	SPXS	2022 Jan 19	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
+51104	Starlink 3366	P      L  M	US	SPXS	2022 Jan 19	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51105	Starlink 3350	P      O  M	US	SPXS	2022 Jan 19	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51106	Starlink 3176	P      O  M	US	SPXS	2022 Jan 19	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51107	Starlink 3368	P      R  M	US	SPXS	2022 Jan 19	2024 Dec 25 0930?	R	297		275	?	0.2	?	2.8		9.0	?	Box + pan
@@ -22694,7 +22694,7 @@
 51139	Starlink 3172	P      L  M	US	SPXS	2022 Jan 19	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51140	Starlink 3175	P      L  M	US	SPXS	2022 Jan 19	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51141	Starlink 3179	P      L  M	US	SPXS	2022 Jan 19	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
-51142	Starlink 3369	P      O  M	US	SPXS	2022 Jan 19	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
+51142	Starlink 3369	P      L  M	US	SPXS	2022 Jan 19	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51143	Starlink 3184	P      O  M	US	SPXS	2022 Jan 19	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51144	Starlink 3185	P      L  M	US	SPXS	2022 Jan 19	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51145	Starlink 3365	P      R  M	US	SPXS	2022 Jan 19	2024 Dec 29 0641	R	297		275	?	0.2	?	2.8		9.0	?	Box + pan
@@ -22901,7 +22901,7 @@
 51741	Starlink 3520	P      L  M	US	SPXS	2022 Feb 21	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51742	Starlink 3521	P      O  M	US	SPXS	2022 Feb 21	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51743	Starlink 3512	P      O  M	US	SPXS	2022 Feb 21	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
-51744	Starlink 3452	P      L  M	US	SPXS	2022 Feb 21	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
+51744	Starlink 3452	P      O  M	US	SPXS	2022 Feb 21	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51745	Starlink 3449	P      O  M	US	SPXS	2022 Feb 21	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51746	Starlink 3502	P      L  M	US	SPXS	2022 Feb 21	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51747	Starlink 3446	P      L  M	US	SPXS	2022 Feb 21	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
@@ -23005,7 +23005,7 @@
 51867	Starlink 3590	P      O  M	US	SPXS	2022 Mar  3	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51868	Starlink 3578	P      L  M	US	SPXS	2022 Mar  3	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51869	Starlink 3588	P      O  M	US	SPXS	2022 Mar  3	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
-51870	Starlink 3591	P      L  M	US	SPXS	2022 Mar  3	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
+51870	Starlink 3591	P      R  M	US	SPXS	2022 Mar  3	2026 Dec  6 1836	R	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51871	Starlink 3567	P      O  M	US	SPXS	2022 Mar  3	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51872	Starlink 3554	P      O  M	US	SPXS	2022 Mar  3	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51873	Starlink 3582	P      L  M	US	SPXS	2022 Mar  3	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
@@ -23081,7 +23081,7 @@
 51992	Starlink 3643	P      O  M	US	SPXS	2022 Mar  9	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51993	Starlink 3648	P      O  M	US	SPXS	2022 Mar  9	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51994	Starlink 3647	P      O  M	US	SPXS	2022 Mar  9	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
-51995	Starlink 3636	P      T  M	US	SPXS	2022 Mar  9	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
+51995	Starlink 3636	P      O  M	US	SPXS	2022 Mar  9	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51996	Starlink 3538	P      O  M	US	SPXS	2022 Mar  9	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51997	Starlink 3589	P      O  M	US	SPXS	2022 Mar  9	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 51998	Starlink 3618	P      O  M	US	SPXS	2022 Mar  9	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
@@ -23160,7 +23160,7 @@
 52108	Starlink 3698	P      O  M	US	SPXS	2022 Mar 19	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 52110	Starlink 3687	P      O  M	US	SPXS	2022 Mar 19	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 52111	Starlink 3708	P      O  M	US	SPXS	2022 Mar 19	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
-52112	Starlink 3734	P      R  M	US	SPXS	2022 Mar 19	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
+52112	Starlink 3734	P      R  M	US	SPXS	2022 Mar 19	2026 Dec  8 1700?	R	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 52113	Starlink 3736	P      O  M	US	SPXS	2022 Mar 19	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 52114	Starlink 3737	P      O  M	US	SPXS	2022 Mar 19	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 52115	Starlink 3685	P      O  M	US	SPXS	2022 Mar 19	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
@@ -23419,7 +23419,7 @@
 52450	Jilin-1 GaoFen 03D 33 xing	P	CN	CGSTL	2022 May  5	2025 Nov 22	R	42		42		1.5	?	1.0	?	1.5	?	Box
 52451	Starlink 3870	P      R  M	US	SPXS	2022 May  6	2026 May 26 0446	R	297		220	?	0.2	?	2.8		9.0	?	Box + pan
 52452	Starlink 3909	P      O  M	US	SPXS	2022 May  6	-	O	297		220	?	0.2	?	2.8		9.0	?	Box + pan
-52453	Starlink 3872	P      O  M	US	SPXS	2022 May  6	-	O	297		220	?	0.2	?	2.8		9.0	?	Box + pan
+52453	Starlink 3872	P      T  M	US	SPXS	2022 May  6	-	O	297		220	?	0.2	?	2.8		9.0	?	Box + pan
 52454	Starlink 3888	P      O  M	US	SPXS	2022 May  6	-	O	297		220	?	0.2	?	2.8		9.0	?	Box + pan
 52455	Starlink 3890	P      O  M	US	SPXS	2022 May  6	-	O	297		220	?	0.2	?	2.8		9.0	?	Box + pan
 52456	Starlink 3896	P      L  M	US	SPXS	2022 May  6	-	O	297		220	?	0.2	?	2.8		9.0	?	Box + pan
@@ -23604,7 +23604,7 @@
 52671	Starlink 4071	P      O  M	US	SPXS	2022 May 18	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 52672	Starlink 4073	P      O  M	US	SPXS	2022 May 18	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 52673	Starlink 3976	P      O  M	US	SPXS	2022 May 18	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
-52674	Starlink 3936	P      L  M	US	SPXS	2022 May 18	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
+52674	Starlink 3936	P      R  M	US	SPXS	2022 May 18	2026 Dec  6 1351	R	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 52675	Starlink 3934	P      L  M	US	SPXS	2022 May 18	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 52676	Starlink 4006	P      O  M	US	SPXS	2022 May 18	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 52677	Starlink 4028	P      R  M	US	SPXS	2022 May 18	2025 Aug 11 0751	R	297		275	?	0.2	?	2.8		9.0	?	Box + pan
@@ -23685,7 +23685,7 @@
 52767	CNCE V4	P	US	MDA	2022 May 25	2024 Apr 18	R	4		4		0.3		0.1		0.3		Box
 52768	CNCE V5	P	US	MDA	2022 May 25	2024 Apr 15?	R	4		4		0.3		0.1		0.3		Box
 52769	Lemur-2 Mimi1307	P	L	SPIREL	2022 May 25	2024 May  4?	R	4.600		4.600		0.3		0.1		0.3		Box+2 pan
-52770	SharedSat 2141	P	BGN	ENDUR	2022 May 25	2025 Sep 25	R	10	?	10	?	0.3		0.2		0.3		Box+2 pan
+52770	SharedSat 2141	P	BG	ENDUR	2022 May 25	2025 Sep 25	R	10	?	10	?	0.3		0.2		0.3		Box+2 pan
 52771	Spark-2	P	US	OMNISP	2022 May 25	-	O	20	?	20	?	0.3		0.2		1.0		Box+2 pan
 52772	CPOD 1	P	US	ARC/TERRAN	2022 May 25	2024 Jun  9	R	4		4		0.3		0.1		0.3		Box
 52773	FossaSat-2E 12	P    D	E	FOSSA	2022 May 25	2023 Oct 31	R	0.500	?	0.500	?	0.1		0.050		0.1		Box
@@ -23728,7 +23728,7 @@
 52830	Starlink 4091	P      R  M	US	SPXS	2022 Jun 17	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 52831	Starlink 4089	P      O  M	US	SPXS	2022 Jun 17	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 52832	Starlink 4083	P      O  M	US	SPXS	2022 Jun 17	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
-52833	Starlink 4086	P      O  M	US	SPXS	2022 Jun 17	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
+52833	Starlink 4086	P      T  M	US	SPXS	2022 Jun 17	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 52834	Starlink 4108	P      O  M	US	SPXS	2022 Jun 17	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 52835	Starlink 4080	P      L  M	US	SPXS	2022 Jun 17	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 52836	Starlink 4043	P      R  M	US	SPXS	2022 Jun 17	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
@@ -23986,7 +23986,7 @@
 53142	Starlink 4101	P      O  M	US	SPXS	2022 Jul 17	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 53143	Starlink 4102	P      L  M	US	SPXS	2022 Jul 17	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 53144	Starlink 4100	P      O  M	US	SPXS	2022 Jul 17	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
-53145	Starlink 4106	P      O  M	US	SPXS	2022 Jul 17	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
+53145	Starlink 4106	P      R  M	US	SPXS	2022 Jul 17	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 53146	Starlink 4099	P      R  M	US	SPXS	2022 Jul 17	2025 Jun  5 0355	R	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 53147	Starlink 4094	P      O  M	US	SPXS	2022 Jul 17	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 53148	Starlink 4066	P      R  M	US	SPXS	2022 Jul 17	2024 Jun 24 1113	R	297		275	?	0.2	?	2.8		9.0	?	Box + pan
@@ -24307,7 +24307,7 @@
 53537	Starlink 4120	P      O  M	US	SPXS	2022 Aug 19	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53538	Starlink 4118	P      R  M	US	SPXS	2022 Aug 19	2026 Feb  7 2256	R	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53539	Starlink 4123	P      R  M	US	SPXS	2022 Aug 19	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
-53540	Starlink 4486	P      L  M	US	SPXS	2022 Aug 19	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
+53540	Starlink 4486	P      O  M	US	SPXS	2022 Aug 19	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53541	Starlink 4485	P      O  M	US	SPXS	2022 Aug 19	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53542	Starlink 4489	P      O  M	US	SPXS	2022 Aug 19	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53543	Starlink 4297	P      O  M	US	SPXS	2022 Aug 19	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
@@ -24324,7 +24324,7 @@
 53554	Starlink 4506	P      L  M	US	SPXS	2022 Aug 19	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53555	Starlink 4504	P      L  M	US	SPXS	2022 Aug 19	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53556	Starlink 4505	P      L  M	US	SPXS	2022 Aug 19	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
-53557	Starlink 4502	P      L  M	US	SPXS	2022 Aug 19	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
+53557	Starlink 4502	P      O  M	US	SPXS	2022 Aug 19	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53558	Starlink 4494	P      L  M	US	SPXS	2022 Aug 19	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53559	Starlink 4508	P      R  M	US	SPXS	2022 Aug 19	2026 Jun  9	R	300		290	?	0.2	?	2.8		9.0	?	Box + pan
 53560	Starlink 4564	P      L  M	US	SPXS	2022 Aug 19	-	O	300		290	?	0.2	?	2.8		9.0	?	Box + pan
@@ -24489,7 +24489,7 @@
 53738	Starlink 4662	P      O  M	US	SPXS	2022 Sep  5	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53740	Starlink 4607	P      R  M	US	SPXS	2022 Sep  5	2026 Nov  8 0500?	R	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53741	Starlink 4614	P      R  M	US	SPXS	2022 Sep  5	2025 Aug  2 2120?	R	305		290	?	0.2	?	2.8		9.0	?	Box + pan
-53742	Starlink 4637	P      T  M	US	SPXS	2022 Sep  5	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
+53742	Starlink 4637	P      R  M	US	SPXS	2022 Sep  5	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53743	Starlink 4645	P      O  M	US	SPXS	2022 Sep  5	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53744	Starlink 4670	P      L  M	US	SPXS	2022 Sep  5	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53745	Starlink 4656	P      O  M	US	SPXS	2022 Sep  5	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
@@ -24528,7 +24528,7 @@
 53786	Starlink 4631	P      R  M	US	SPXS	2022 Sep 11	2025 Aug 23 1212	R	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53787	Starlink 4743	P      O  M	US	SPXS	2022 Sep 11	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53789	Starlink 4666	P      O  M	US	SPXS	2022 Sep 11	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
-53790	Starlink 4734	P      L  M	US	SPXS	2022 Sep 11	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
+53790	Starlink 4734	P      R  M	US	SPXS	2022 Sep 11	2026 Dec  6 1419?	R	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53792	Starlink 4739	P      O  M	US	SPXS	2022 Sep 11	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53793	Starlink 4728	P      O  M	US	SPXS	2022 Sep 11	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53794	Starlink 4730	P      O  M	US	SPXS	2022 Sep 11	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
@@ -24568,11 +24568,11 @@
 53836	Starlink 4778	P      R  M	US	SPXS	2022 Sep 19	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53837	Starlink 4776	P      O  M	US	SPXS	2022 Sep 19	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53838	Starlink 4773	P      O  M	US	SPXS	2022 Sep 19	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
-53839	Starlink 4784	P      O  M	US	SPXS	2022 Sep 19	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
+53839	Starlink 4784	P      T  M	US	SPXS	2022 Sep 19	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53840	Starlink 4766	P      L  M	US	SPXS	2022 Sep 19	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53841	Starlink 4750	P      O  M	US	SPXS	2022 Sep 19	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53842	Starlink 4754	P      O  M	US	SPXS	2022 Sep 19	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
-53843	Starlink 4769	P      R  M	US	SPXS	2022 Sep 19	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
+53843	Starlink 4769	P      O  M	US	SPXS	2022 Sep 19	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53844	Starlink 4745	P      O  M	US	SPXS	2022 Sep 19	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53845	Starlink 4753	P      O  M	US	SPXS	2022 Sep 19	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53846	Starlink 4746	P      O  M	US	SPXS	2022 Sep 19	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
@@ -24650,13 +24650,13 @@
 53925	Starlink 5011	P      O  M	US	SPXS	2022 Sep 24	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53926	Starlink 5014	P      R  M	US	SPXS	2022 Sep 24	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53927	Starlink 5008	P      M  M	US	SPXS	2022 Sep 24	2025 Nov 17 1508	R	305		290	?	0.2	?	2.8		9.0	?	Box + pan
-53928	Starlink 5009	P      O  M	US	SPXS	2022 Sep 24	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
+53928	Starlink 5009	P      L  M	US	SPXS	2022 Sep 24	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53929	Starlink 5018	P      L  M	US	SPXS	2022 Sep 24	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53930	Starlink 5010	P      L  M	US	SPXS	2022 Sep 24	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53931	Starlink 5015	P      R  M	US	SPXS	2022 Sep 24	2025 Nov 27 1945	R	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53932	Starlink 4772	P      O  M	US	SPXS	2022 Sep 24	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53933	Starlink 4782	P      O  M	US	SPXS	2022 Sep 24	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
-53934	Starlink 4775	P      L  M	US	SPXS	2022 Sep 24	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
+53934	Starlink 4775	P      O  M	US	SPXS	2022 Sep 24	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53935	Starlink 5000	P      R  M	US	SPXS	2022 Sep 24	2026 Jul  7 1620	R	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53936	Starlink 4791	P      L  M	US	SPXS	2022 Sep 24	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 53937	Starlink 4765	P      R  M	US	SPXS	2022 Sep 24	2025 Jan 14 0011	R	305		290	?	0.2	?	2.8		9.0	?	Box + pan
@@ -24782,7 +24782,7 @@
 54074	Starlink 5192	P      O  M	US	SPXS	2022 Oct 20	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 54075	Starlink 5212	P      L  M	US	SPXS	2022 Oct 20	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 54076	Starlink 5201	P      O  M	US	SPXS	2022 Oct 20	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
-54077	Starlink 5171	P      L  M	US	SPXS	2022 Oct 20	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
+54077	Starlink 5171	P      O  M	US	SPXS	2022 Oct 20	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 54078	Starlink 5138	P      R  M	US	SPXS	2022 Oct 20	2025 Nov 23	R	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 54079	Starlink 5175	P      O  M	US	SPXS	2022 Oct 20	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 54080	Starlink 5160	P      R  M	US	SPXS	2022 Oct 20	2026 Jun 20 0232	R	305		290	?	0.2	?	2.8		9.0	?	Box + pan
@@ -24802,7 +24802,7 @@
 54094	Starlink 5219	P      R  M	US	SPXS	2022 Oct 20	2026 Jan 13 2236	R	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 54095	Starlink 5193	P      O  M	US	SPXS	2022 Oct 20	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 54096	Starlink 5188	P      O  M	US	SPXS	2022 Oct 20	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
-54097	Starlink 5197	P      L  M	US	SPXS	2022 Oct 20	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
+54097	Starlink 5197	P      O  M	US	SPXS	2022 Oct 20	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 54098	Starlink 5217	P      O  M	US	SPXS	2022 Oct 20	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 54099	Starlink 5198	P      O  M	US	SPXS	2022 Oct 20	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 54100	Starlink 5185	P      O  M	US	SPXS	2022 Oct 20	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
@@ -25413,7 +25413,7 @@
 54768	Starlink 5444	P      L  M	US	SPXS	2022 Dec 17	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 54769	Starlink 5404	P      R  M	US	SPXS	2022 Dec 17	2025 Jan  3 2328	R	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 54770	Starlink 5448	P      O  M	US	SPXS	2022 Dec 17	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
-54771	Starlink 5451	P      T  M	US	SPXS	2022 Dec 17	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
+54771	Starlink 5451	P      O  M	US	SPXS	2022 Dec 17	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 54772	Starlink 5452	P      O  M	US	SPXS	2022 Dec 17	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 54773	Starlink 5453	P      O  M	US	SPXS	2022 Dec 17	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 54774	Starlink 5454	P      O  M	US	SPXS	2022 Dec 17	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
@@ -25645,7 +25645,7 @@
 55000	deb Raduga-1M	D  XG	RU	VVKOV	2013 Nov 11	-	O	0		0		0.0		0.0		0.0		-
 55001	deb CZ-6A Y2	D  P	CN	CNSA	2022 Nov 11	-	O	0		0		0.0		0.0		0.0		-
 55002	deb CZ-6A Y2	D  P	CN	CNSA	2022 Nov 11	-	O	0		0		0.0		0.0		0.0		-
-55003	deb CZ-6A Y2	D  P	CN	CNSA	2022 Nov 11	-	O	0		0		0.0		0.0		0.0		-
+55003	deb CZ-6A Y2	D  P	CN	CNSA	2022 Nov 11	2026 Nov 19	R	0		0		0.0		0.0		0.0		-
 55004	deb CZ-6A Y2	D  P	CN	CNSA	2022 Nov 11	2025 Dec  8	R	0		0		0.0		0.0		0.0		-
 55005	deb CZ-6A Y2	D  P	CN	CNSA	2022 Nov 11	2024 Jun 26	R	0		0		0.0		0.0		0.0		-
 55006	deb CZ-6A Y2	D  P	CN	CNSA	2022 Nov 11	-	O	0		0		0.0		0.0		0.0		-
@@ -27425,7 +27425,7 @@
 56805	Starlink 6064	P      L  M	US	SPXS	2023 May 31	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 56806	Starlink 6072	P      L  M	US	SPXS	2023 May 31	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 56807	Starlink 6073	P      L  M	US	SPXS	2023 May 31	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
-56808	Starlink 6042	P      T  M	US	SPXS	2023 May 31	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
+56808	Starlink 6042	P      L  M	US	SPXS	2023 May 31	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 56809	Starlink 6040	P      L  M	US	SPXS	2023 May 31	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 56810	Starlink 6031	P      L  M	US	SPXS	2023 May 31	-	O	305		290	?	0.2	?	2.8		9.0	?	Box + pan
 56811	Starlink 6063	P      R  M	US	SPXS	2023 May 31	2026 May 26 0855	R	305		290	?	0.2	?	2.8		9.0	?	Box + pan
@@ -27841,7 +27841,7 @@
 57307	Starlink 30209	P      R  M	US	SPXS	2023 Jul 10	2026 Mar  2 1431	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57308	Starlink 30194	P      R  M	US	SPXS	2023 Jul 10	2025 Sep  1	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57309	Starlink 30163	P      R  M	US	SPXS	2023 Jul 10	2025 Dec 20 0346	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
-57310	Starlink 30184	P      T  M	US	SPXS	2023 Jul 10	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
+57310	Starlink 30184	P      L  M	US	SPXS	2023 Jul 10	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57311	Starlink 30175	P      R  M	US	SPXS	2023 Jul 10	2026 Feb 24 0359	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57316	Moonlighter	P ---D-	US	AERO/SFSSC	2023 Jun  5	2024 Feb 10	R	4		4		0.2		0.1		0.2		Box
 57318	Yuanzheng-1S Y3	R3	CN	CASC	2023 Jul  9	2023 Jul 22	R	2500	?	2500	?	4.0	?	3.0	?	4.0	?	Double cone
@@ -27996,7 +27996,7 @@
 57467	Starlink 30092	P      O  M	US	SPXS	2023 Jul 28	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57468	Starlink 30039	P      O  M	US	SPXS	2023 Jul 28	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57469	Starlink 30171	P      O  M	US	SPXS	2023 Jul 28	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
-57470	Starlink 30186	P      L  M	US	SPXS	2023 Jul 28	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
+57470	Starlink 30186	P      R  M	US	SPXS	2023 Jul 28	2026 Dec  8 2143	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57471	Starlink 30190	P      R  M	US	SPXS	2023 Jul 28	2025 Dec 11 0138	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57472	Starlink 30204	P      O  M	US	SPXS	2023 Jul 28	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57473	Starlink 30187	P      R  M	US	SPXS	2023 Jul 28	2026 Apr  8 2121	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
@@ -28856,7 +28856,7 @@
 58336	Elliot	P	US	SPIREG/GHG	2023 Nov 11	-	O	20	?	20	?	0.4	?	0.4	?	0.4	?	Box
 58337	Lemur-2 Mango 2B	P	US	SPIRE/JACOBS	2023 Nov 11	2024 Nov  5	R	4.600		4.600		0.3		0.1		0.3		Box+2 pan
 58338	Barry-1	P	US	ROGUE	2023 Nov 11	2025 Apr 12	R	5		5		0.3		0.2		0.3		Box
-58339	Platform-5	P	BGN	ENDUR	2023 Nov 11	2025 Apr 22	R	5		5		0.3		0.2		0.3		Box
+58339	Platform-5	P	BG	ENDUR	2023 Nov 11	2025 Apr 22	R	5		5		0.3		0.2		0.3		Box
 58340	Vanguard	P	US	SPIREG/GHG	2023 Nov 11	-	O	20	?	20	?	0.4	?	0.4	?	0.4	?	Box
 58341	NinjaSat	P	J	RIKEN/MITSUI	2023 Nov 11	2025 Sep 18	R	10	?	10	?	0.3		0.2		0.4		Box + 2 pan
 58342	PEARL-1C	P	TW	FOXC	2023 Nov 11	2025 Dec  9	R	8.800		8.800		0.3		0.2		0.3		Box+2 pan
@@ -29221,9 +29221,9 @@
 58705	Starlink 11072	P      L mM	US	SPXS	2024 Jan  3	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 58706	Starlink 11075	P      R mM	US	SPXS	2024 Jan  3	2026 Nov 15 1714	R	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 58707	Starlink 11077	P      O mM	US	SPXS	2024 Jan  3	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
-58708	Starlink 11079	P      O mM	US	SPXS	2024 Jan  3	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
-58709	Starlink 11076	P      O mM	US	SPXS	2024 Jan  3	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
-58710	Starlink 11078	P      O mM	US	SPXS	2024 Jan  3	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
+58708	Starlink 11079	P      L mM	US	SPXS	2024 Jan  3	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
+58709	Starlink 11076	P      L mM	US	SPXS	2024 Jan  3	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
+58710	Starlink 11078	P      L mM	US	SPXS	2024 Jan  3	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 58711	Starlink 31031	P      O  M	US	SPXS	2024 Jan  3	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 58712	Starlink 31029	P      O  M	US	SPXS	2024 Jan  3	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 58713	Starlink 30973	P      O  M	US	SPXS	2024 Jan  3	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
@@ -29406,7 +29406,7 @@
 58892	Starlink 31254	P      R  M	US	SPXS	2024 Jan 29	2026 Jan 19 1016	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 58893	Starlink 31255	P      O  M	US	SPXS	2024 Jan 29	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 58894	Starlink 31243	P      O  M	US	SPXS	2024 Jan 29	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
-58895	Starlink 31218	P      L  M	US	SPXS	2024 Jan 29	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
+58895	Starlink 31218	P      O  M	US	SPXS	2024 Jan 29	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 58896	Starlink 31221	P      R  M	US	SPXS	2024 Jan 29	2025 Oct  8 1356	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 58897	Starlink 31190	P      O  M	US	SPXS	2024 Jan 29	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 58898	S.S. Patricia Robertson	PP-H-V-	US	NGIS	2024 Jan 30	2024 Feb  1 0959	GRP	2474		2474		6.4		2.9		10.5		Cyl+ 2 pan
@@ -29499,7 +29499,7 @@
 58989	TIRSAT	P	J	JSS	2024 Feb 17	-	O	5	?	5	?	0.380		0.120		0.8		Box +4 pan
 58990	Insat 3DS	P	IN	ISRO	2024 Feb 17	-	O	2275		960	?	2.4		1.6		9.5		Box+2 pan
 58991	GSLV CUS-13?	R3	IN	ISRO	2024 Feb 17	-	O	2630		2630		9.9		2.8		9.9		Cyl
-58992	ADRAS-J	P	J	ASTSC	2024 Feb 18	-	O	150		120	?	1.2		0.8		3.7		Box+2 pan
+58992	ADRAS-J	P	J	ASTSC	2024 Feb 18	2026 Dec  7 2000?	R	150		120	?	1.2		0.8		3.7		Box+2 pan
 58993	Electron 44 Kick Stage	R3	NZ	RLABN	2024 Feb 18	2026 Sep 10	R	43	?	43	?	0.4		1.2		1.2		Trunc cone
 58994	Electron 44 Stage 2	R2	NZ	RLABN	2024 Feb 18	2024 Mar  6 0215?	R	250	?	250	?	2.4		1.2		2.4		Cyl
 58995	Merah Putih 2	P   G	ID	TELK	2024 Feb 20	-	O	4000		2500	?	5.0	?	3.5	?	30.0	?	Box + 2 Pan
@@ -29765,7 +29765,7 @@
 59266	Starlink 31648	P      O  M	US	SPXS	2024 Mar 19	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 59267	Starlink 31579	P      O  M	US	SPXS	2024 Mar 19	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 59268	Starlink 31627	P      O  M	US	SPXS	2024 Mar 19	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
-59269	Starlink 31609	P      O  M	US	SPXS	2024 Mar 19	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
+59269	Starlink 31609	P      T  M	US	SPXS	2024 Mar 19	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 59270	Starlink 31616	P      O  M	US	SPXS	2024 Mar 19	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 59271	Starlink 31630	P      R  M	US	SPXS	2024 Mar 19	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 59272	Starlink 31623	P      O  M	US	SPXS	2024 Mar 19	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
@@ -29918,10 +29918,10 @@
 59419	Starlink 31415	P      O  M	US	SPXS	2024 Apr  5	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 59420	Starlink 31466	P      O  M	US	SPXS	2024 Apr  5	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 59421	Starlink 11087	P      O mM	US	SPXS	2024 Apr  7	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
-59422	Starlink 11090	P      O mM	US	SPXS	2024 Apr  7	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
+59422	Starlink 11090	P      L mM	US	SPXS	2024 Apr  7	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 59423	Starlink 11093	P      O mM	US	SPXS	2024 Apr  7	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 59424	Starlink 11083	P      O mM	US	SPXS	2024 Apr  7	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
-59425	Starlink 11085	P      O mM	US	SPXS	2024 Apr  7	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
+59425	Starlink 11085	P      L mM	US	SPXS	2024 Apr  7	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 59426	Starlink 11089	P      O mM	US	SPXS	2024 Apr  7	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 59427	Starlink 31757	P      O  M	US	SPXS	2024 Apr  7	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 59428	Starlink 31752	P      F  M	US	SPXS	2024 Apr  7	2024 Sep 25 1357	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
@@ -30252,9 +30252,9 @@
 59760	Starlink 11098	P      O mM	US	SPXS	2024 May 14	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 59761	Starlink 11117	P      O mM	US	SPXS	2024 May 14	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 59762	Starlink 11110	P      O mM	US	SPXS	2024 May 14	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
-59763	Starlink 11104	P      O mM	US	SPXS	2024 May 14	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
+59763	Starlink 11104	P      L mM	US	SPXS	2024 May 14	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 59764	Starlink 11111	P      R mM	US	SPXS	2024 May 14	2026 Aug 17 1731	R	960		910	?	0.3	?	4.1		29.0	?	Box + pan
-59765	Starlink 11106	P      O mM	US	SPXS	2024 May 14	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
+59765	Starlink 11106	P      L mM	US	SPXS	2024 May 14	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 59766	Starlink 31739	P      O  M	US	SPXS	2024 May 14	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 59767	Starlink 31828	P      O  M	US	SPXS	2024 May 14	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 59768	Starlink 31826	P      L  M	US	SPXS	2024 May 14	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
@@ -30425,7 +30425,7 @@
 59936	Starlink 31962	P      O  M	US	SPXS	2024 Jun  1	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 59937	Starlink 31879	P      O  M	US	SPXS	2024 Jun  1	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 59938	Starlink 31876	P      O  M	US	SPXS	2024 Jun  1	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
-59939	Starlink 31955	P      T  M	US	SPXS	2024 Jun  1	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
+59939	Starlink 31955	P      L  M	US	SPXS	2024 Jun  1	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 59940	Starlink 31946	P      O  M	US	SPXS	2024 Jun  1	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 59941	Starlink 31948	P      O  M	US	SPXS	2024 Jun  1	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 59942	Starlink 31900	P      O  M	US	SPXS	2024 Jun  1	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
@@ -30736,7 +30736,7 @@
 60252	deb DMSP F-8	D  B	US	AFSMC	1987 Jun 20	-	O	0		0		0.0		0.0		0.0		-
 60253	deb DMSP F-8	D  B	US	AFSMC	1987 Jun 20	2024 Oct  4	R	0		0		0.0		0.0		0.0		-
 60254	deb DMSP F-8	D  B	US	AFSMC	1987 Jun 20	2024 Oct  4	R	0		0		0.0		0.0		0.0		-
-60255	Starlink 32138	P      O  M	US	SPXS	2024 Jul 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
+60255	Starlink 32138	P      L  M	US	SPXS	2024 Jul 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 60256	Starlink 32212	P      L  M	US	SPXS	2024 Jul 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 60257	Starlink 32166	P      O  M	US	SPXS	2024 Jul 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 60258	Starlink 32200	P      O  M	US	SPXS	2024 Jul 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
@@ -30744,7 +30744,7 @@
 60260	Starlink 32125	P      O  M	US	SPXS	2024 Jul 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 60261	Starlink 32160	P      O  M	US	SPXS	2024 Jul 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 60262	Starlink 32163	P      O  M	US	SPXS	2024 Jul 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
-60263	Starlink 32148	P      L  M	US	SPXS	2024 Jul 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
+60263	Starlink 32148	P      O  M	US	SPXS	2024 Jul 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 60264	Starlink 32121	P      O  M	US	SPXS	2024 Jul 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 60265	Starlink 32120	P      O  M	US	SPXS	2024 Jul 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 60266	Starlink 32205	P      O  M	US	SPXS	2024 Jul 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
@@ -30778,7 +30778,7 @@
 60294	Starlink 32150	P      O  M	US	SPXS	2024 Jul 28	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 60295	Starlink 32126	P      O  M	US	SPXS	2024 Jul 28	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 60296	Starlink 32143	P      O  M	US	SPXS	2024 Jul 28	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
-60297	Starlink 32034	P      L  M	US	SPXS	2024 Jul 28	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
+60297	Starlink 32034	P      O  M	US	SPXS	2024 Jul 28	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 60298	Starlink 32124	P      L  M	US	SPXS	2024 Jul 28	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 60299	Starlink 32151	P      O  M	US	SPXS	2024 Jul 28	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 60300	Starlink 32134	P      O  M	US	SPXS	2024 Jul 28	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
@@ -31462,18 +31462,18 @@
 60988	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	-	O	0		0		0.0		0.0		0.0		-
 60989	Sentinel-2C	P	I-EU	COPERN/ESA	2024 Sep  5	-	O	1143		1010		3.4		1.8		5.0	?	Box + 1 panel
 60990	Starlink 11278	P      F  M	US	SPXS	2024 Sep  5	2024 Sep 12 2233	R	960		910	?	0.3	?	4.1		29.0	?	Box + pan
-60991	Starlink 11289	P      O  M	US	SPXS	2024 Sep  5	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
-60992	Starlink 11282	P      O  M	US	SPXS	2024 Sep  5	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
+60991	Starlink 11289	P      L  M	US	SPXS	2024 Sep  5	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
+60992	Starlink 11282	P      L  M	US	SPXS	2024 Sep  5	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 60993	Starlink 11283	P      O  M	US	SPXS	2024 Sep  5	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
-60994	Starlink 11267	P      O  M	US	SPXS	2024 Sep  5	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
+60994	Starlink 11267	P      L  M	US	SPXS	2024 Sep  5	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 60995	Starlink 11269	P      O  M	US	SPXS	2024 Sep  5	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 60996	Starlink 11281	P      O  M	US	SPXS	2024 Sep  5	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 60997	Starlink 11260	P      O  M	US	SPXS	2024 Sep  5	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 60998	Starlink 11287	P      O  M	US	SPXS	2024 Sep  5	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 60999	Starlink 11270	P      O  M	US	SPXS	2024 Sep  5	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
-61000	Starlink 11290	P      O  M	US	SPXS	2024 Sep  5	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
-61001	Starlink 11274	P      O  M	US	SPXS	2024 Sep  5	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
-61002	Starlink 11288	P      O  M	US	SPXS	2024 Sep  5	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
+61000	Starlink 11290	P      L  M	US	SPXS	2024 Sep  5	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
+61001	Starlink 11274	P      L  M	US	SPXS	2024 Sep  5	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
+61002	Starlink 11288	P      L  M	US	SPXS	2024 Sep  5	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 61003	Starlink 32279	P      O  M	US	SPXS	2024 Sep  5	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 61004	Starlink 32336	P      O  M	US	SPXS	2024 Sep  5	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 61005	Starlink 32284	P      O  M	US	SPXS	2024 Sep  5	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
@@ -31639,7 +31639,7 @@
 61165	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	2025 Apr  4	R	0		0		0.0		0.0		0.0		-
 61166	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	-	O	0		0		0.0		0.0		0.0		-
 61167	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	-	O	0		0		0.0		0.0		0.0		-
-61168	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	-	O	0		0		0.0		0.0		0.0		-
+61168	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	2026 Dec  5	R	0		0		0.0		0.0		0.0		-
 61169	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	-	O	0		0		0.0		0.0		0.0		-
 61170	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	-	O	0		0		0.0		0.0		0.0		-
 61171	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	-	O	0		0		0.0		0.0		0.0		-
@@ -31968,13 +31968,13 @@
 61507	Europa Clipper	P   D      D	US	JPL	2024 Oct 14	2024 Oct 14 2241	DSO	5991		3241		5.0		1.5		30.5		Box+ 2 pan
 61508	Falcon Heavy-011 Stage 2	R2  D      D	US	SPX	2024 Oct 14	2024 Oct 14 2241	DSO	4000	?	4000	?	12.6	?	3.6		12.6		Cyl
 61509	Starlink 32174	P      O  M	US	SPXS	2024 Oct 15	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
-61510	Starlink 32139	P      L  M	US	SPXS	2024 Oct 15	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
+61510	Starlink 32139	P      O  M	US	SPXS	2024 Oct 15	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 61511	Starlink 32140	P      O  M	US	SPXS	2024 Oct 15	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 61512	Starlink 32201	P      O  M	US	SPXS	2024 Oct 15	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 61513	Starlink 32030	P      O  M	US	SPXS	2024 Oct 15	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 61514	Starlink 31837	P      O  M	US	SPXS	2024 Oct 15	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 61515	Starlink 32136	P      O  M	US	SPXS	2024 Oct 15	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
-61516	Starlink 32047	P      O  M	US	SPXS	2024 Oct 15	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
+61516	Starlink 32047	P      L  M	US	SPXS	2024 Oct 15	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 61517	Starlink 31756	P      O  M	US	SPXS	2024 Oct 15	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 61518	Starlink 32172	P      O  M	US	SPXS	2024 Oct 15	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 61519	Starlink 32338	P      O  M	US	SPXS	2024 Oct 15	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
@@ -32155,7 +32155,7 @@
 61694	Starlink 11348	P      O  M	US	SPXS	2024 Oct 30	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 61695	Starlink 11327	P      O  M	US	SPXS	2024 Oct 30	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 61696	Starlink 11341	P      O  M	US	SPXS	2024 Oct 30	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
-61697	Starlink 11346	P      O  M	US	SPXS	2024 Oct 30	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
+61697	Starlink 11346	P      L  M	US	SPXS	2024 Oct 30	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 61698	Starlink 11336	P      R  M	US	SPXS	2024 Oct 30	2025 Dec 11?	R	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 61699	Starlink 11296	P      O  M	US	SPXS	2024 Oct 30	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 61700	Starlink 32349	P      O  M	US	SPXS	2024 Oct 30	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
@@ -32236,7 +32236,7 @@
 61782	TUSUR GO	P	RU	TUSUR	2024 Nov  4	2026 May  7	R	5		5		0.3		0.1		0.3		Box
 61783	ZIMSAT-2	P	ZW	ZINGSA/YUZGU	2024 Nov  4	2026 Jan 20	R	5		5		0.3		0.1		0.3		Box
 61784	SamSat-Ion 2	P	RU	SNIU	2024 Nov  4	-	O	3		3		0.3		0.1		0.3		Box
-61785	RTU MIREA1	P	RU	MIREA	2024 Nov  4	-	O	4		4		0.3		0.1		0.3		Box
+61785	RTU MIREA1	P	RU	MIREA	2024 Nov  4	2026 Dec  2	R	4		4		0.3		0.1		0.3		Box
 61786	SITRO-AIS-38	P	RU	SITRO	2024 Nov  4	-	O	3		3		0.3		0.1		0.3		Box
 61788	SITRO-AIS-45	P	RU	SITRO	2024 Nov  4	-	O	3		3		0.3		0.1		0.3		Box
 61789	SITRO-AIS-17	P	RU	SITRO	2024 Nov  4	-	O	3		3		0.3		0.1		0.3		Box
@@ -33024,11 +33024,11 @@
 62604	Starlink 32710	P      O  M	US	SPXS	2025 Jan 13	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 62605	Starlink 32742	P      O  M	US	SPXS	2025 Jan 13	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 62606	Starlink 32783	P      O  M	US	SPXS	2025 Jan 13	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
-62607	Starlink 32784	P      R  M	US	SPXS	2025 Jan 13	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
+62607	Starlink 32784	P      R  M	US	SPXS	2025 Jan 13	2026 Dec  8 1606	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 62608	Dragon Trunk	C  A T	US	SPX	2024 Nov  5	2025 Jan 29 1743	R	2300	?	2300	?	3.7		3.7		3.7		Cyl
 62609	Buzzzer-1	P	F	UNSEEN	2025 Jan 14	-	O	10	?	10	?	0.3		0.2		0.3		Box+2 pan
 62610	Edison-1	P	DK	SPINV/ESA	2025 Jan 14	-	O	15	?	15	?	0.4		0.2		1.8		Box+ panel
-62611	Balkan-1	P	BGN	ENDUR	2025 Jan 14	-	O	32		32		0.4		0.2		0.6		Box+2 pan
+62611	Balkan-1	P	BG	ENDUR	2025 Jan 14	-	O	32		32		0.4		0.2		0.6		Box+2 pan
 62612	GESAT Gen1	P	F	ABSEN/NANAV	2025 Jan 14	-	O	30		30		0.4		0.2		1.0		Box+ 2 pan
 62613	Flock 4g-8	P      O	US	PLAN	2025 Jan 14	-	O	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 62616	InnoCube	P	D	TUB	2025 Jan 14	-	O	4	?	4	?	0.3		0.1		0.3		Box
@@ -33158,7 +33158,7 @@
 62756	USA 485	P      D cM	US	NROC	2025 Jan 21	2026 Nov 25 1503	R	800		750	?	0.3	?	4.1		29.0	?	Box + pan
 62757	USA 486	P      D cM	US	NROC	2025 Jan 21	2026 Nov 29 0013	R	800		750	?	0.3	?	4.1		29.0	?	Box + pan
 62758	Starlink 33596	P      O  M	US	SPXS	2025 Jan 21	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-62759	Starlink 33589	P      O  M	US	SPXS	2025 Jan 21	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+62759	Starlink 33589	P      L  M	US	SPXS	2025 Jan 21	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 62760	Starlink 33575	P      O  M	US	SPXS	2025 Jan 21	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 62761	Starlink 33584	P      O  M	US	SPXS	2025 Jan 21	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 62762	Starlink 33577	P      O  M	US	SPXS	2025 Jan 21	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
@@ -33244,7 +33244,7 @@
 62842	Starlink 32755	P      O  M	US	SPXS	2025 Jan 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 62843	Starlink 32797	P      O  M	US	SPXS	2025 Jan 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 62844	Starlink 32794	P      O  M	US	SPXS	2025 Jan 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
-62845	Starlink 32807	P      T  M	US	SPXS	2025 Jan 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
+62845	Starlink 32807	P      L  M	US	SPXS	2025 Jan 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 62846	Starlink 32804	P      O  M	US	SPXS	2025 Jan 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 62847	Starlink 32799	P      O  M	US	SPXS	2025 Jan 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 62848	Starlink 32781	P      O  M	US	SPXS	2025 Jan 27	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
@@ -33775,7 +33775,7 @@
 63386	Starlink 33571	P      O  M	US	SPXS	2025 Mar 26	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63387	Starlink 33533	P      O  M	US	SPXS	2025 Mar 26	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63388	Starlink 33629	P      O  M	US	SPXS	2025 Mar 26	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-63389	Starlink 33656	P      O  M	US	SPXS	2025 Mar 26	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+63389	Starlink 33656	P      L  M	US	SPXS	2025 Mar 26	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63390	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	-	O	0		0		0.0		0.0		0.0		-
 63391	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	-	O	0		0		0.0		0.0		0.0		-
 63392	deb CZ-6A Y21	D  P	CN	CNSA	2024 Aug  6	-	O	0		0		0.0		0.0		0.0		-
@@ -33815,9 +33815,9 @@
 63426	Starlink 33615	P      O  M	US	SPXS	2025 Mar 31	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63427	Dragon Reslience (Fram-2)	PH-H-V-	US	SPX	2025 Apr  1	2025 Apr  4 1619:28	L	10890	?	9500	?	4.9		4.0		4.9		Frust + Cyl
 63428	Xingwang Jishu SW 06-01	P      F  M	CN	ZXW	2025 Apr  1	2025 Oct 16 1700	R	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
-63429	Xingwang Jishu SW 06-02	P      T  M	CN	ZXW	2025 Apr  1	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
+63429	Xingwang Jishu SW 06-02	P      O  M	CN	ZXW	2025 Apr  1	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
 63430	Xingwang Jishu SW 06-03	P      O  M	CN	ZXW	2025 Apr  1	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
-63431	Xingwang Jishu SW 06-04	P      T  M	CN	ZXW	2025 Apr  1	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
+63431	Xingwang Jishu SW 06-04	P      O  M	CN	ZXW	2025 Apr  1	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
 63432	Tianping-3A(02)	P	CN	ZJUNI	2025 Apr  3	-	O	200	?	200	?	0.3	?	0.3	?	0.6	?	Box
 63433	Starlink 33682	P      O  M	US	SPXS	2025 Apr  4	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63434	Starlink 33710	P      O  M	US	SPXS	2025 Apr  4	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
@@ -33871,7 +33871,7 @@
 63482	Starlink 33667	P      R rM	US	SPXS	2025 Apr  6	2025 Nov 12 1942	R	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63483	Starlink 33688	P      O  M	US	SPXS	2025 Apr  6	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63484	Starlink 33700	P      O  M	US	SPXS	2025 Apr  6	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-63485	Starlink 33687	P      T  M	US	SPXS	2025 Apr  6	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+63485	Starlink 33687	P      O  M	US	SPXS	2025 Apr  6	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63486	Starlink 33716	P      O  M	US	SPXS	2025 Apr  6	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63487	Starlink 33754	P      O  M	US	SPXS	2025 Apr  6	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63488	PoSAT-2	P	P	LUSO	2025 Jan 14	-	O	5		5		0.3		0.1		0.5		Box+ 2 pan
@@ -33887,7 +33887,7 @@
 63498	Starlink 33833	P      O  M	US	SPXS	2025 Apr  7	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63499	Starlink 33534	P      O  M	US	SPXS	2025 Apr  7	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63500	Starlink 33838	P      O  M	US	SPXS	2025 Apr  7	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-63501	Starlink 33837	P      L  M	US	SPXS	2025 Apr  7	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+63501	Starlink 33837	P      O  M	US	SPXS	2025 Apr  7	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63502	Starlink 33818	P      O  M	US	SPXS	2025 Apr  7	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63503	Starlink 33583	P      O  M	US	SPXS	2025 Apr  7	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63504	Starlink 33811	P      O  M	US	SPXS	2025 Apr  7	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
@@ -34476,11 +34476,11 @@
 64104	Starlink 34176	P      O  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64105	Starlink 33949	P      O  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64106	Starlink 33970	P      O  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-64107	Starlink 33912	P      L  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+64107	Starlink 33912	P      O  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64108	Starlink 34156	P      O  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64109	Starlink 34124	P      O  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64110	Starlink 34145	P      O  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-64111	Starlink 34148	P      L  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+64111	Starlink 34148	P      O  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64112	Starlink 34136	P      O  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64113	Starlink 33839	P      O  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64114	Starlink 34064	P      O  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
@@ -34490,7 +34490,7 @@
 64118	Starlink 33964	P      O  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64119	Starlink 34160	P      O  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64120	Starlink 34151	P      O  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-64121	Starlink 34189	P      O  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+64121	Starlink 34189	P      T  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64122	Starlink 33991	P      O  M	US	SPXS	2025 May 23	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64123	Starlink 11727	P      O  M	US	SPXS	2025 May 24	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
 64124	Starlink 11724	P      O  M	US	SPXS	2025 May 24	-	O	960		910	?	0.3	?	4.1		29.0	?	Box + pan
@@ -34831,7 +34831,7 @@
 64459	Starlink 34421	P      O  M	US	SPXS	2025 Jun 18	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64460	Starlink 34423	P      O  M	US	SPXS	2025 Jun 18	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64461	Starlink 34418	P      O  M	US	SPXS	2025 Jun 18	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-64462	Starlink 34336	P      L  M	US	SPXS	2025 Jun 18	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+64462	Starlink 34336	P      O  M	US	SPXS	2025 Jun 18	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64463	Starlink 34400	P      O  M	US	SPXS	2025 Jun 18	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64464	Starlink 34429	P      O  M	US	SPXS	2025 Jun 18	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64465	Starlink 34449	P      O  M	US	SPXS	2025 Jun 18	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
@@ -35440,7 +35440,7 @@
 65084	Starlink 34601	P      O  M	US	SPXS	2025 Aug  4	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 65085	Starlink 34792	P      R  M	US	SPXS	2025 Aug  4	2026 Apr 24 2015	R	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 65086	Starlink 34822	P      O  M	US	SPXS	2025 Aug  4	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-65087	Starlink 34686	P      O  M	US	SPXS	2025 Aug  4	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+65087	Starlink 34686	P      L  M	US	SPXS	2025 Aug  4	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 65088	Starlink 34594	P      O  M	US	SPXS	2025 Aug  4	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 65089	Starlink 34665	P      O  M	US	SPXS	2025 Aug  4	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 65090	Starlink 34673	P      O  M	US	SPXS	2025 Aug  4	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
@@ -35680,8 +35680,8 @@
 65329	Starlink 34908	P      O  M	US	SPXS	2025 Aug 27	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 65330	Starlink 34864	P      O  M	US	SPXS	2025 Aug 27	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 65331	Starlink 34918	P      O  M	US	SPXS	2025 Aug 27	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-65332	Starlink 33890	P      O  M	US	SPXS	2025 Aug 27	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-65333	Starlink 34602	P      L  M	US	SPXS	2025 Aug 27	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+65332	Starlink 33890	P      L  M	US	SPXS	2025 Aug 27	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+65333	Starlink 34602	P      O  M	US	SPXS	2025 Aug 27	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 65334	Starlink 34878	P      O  M	US	SPXS	2025 Aug 27	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 65335	Starlink 34874	P      O  M	US	SPXS	2025 Aug 27	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 65336	Starlink 34835	P      O  M	US	SPXS	2025 Aug 27	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
@@ -36575,7 +36575,7 @@
 66236	Starlink 35454	P      O  M	US	SPXS	2025 Oct 29	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 66237	Starlink 35557	P      O  M	US	SPXS	2025 Oct 29	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 66238	Starlink 35556	P      O  M	US	SPXS	2025 Oct 29	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-66239	Starlink 35554	P      O  M	US	SPXS	2025 Oct 29	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+66239	Starlink 35554	P      L  M	US	SPXS	2025 Oct 29	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 66240	Starlink 35546	P      O  M	US	SPXS	2025 Oct 29	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 66241	Starlink 35497	P      O  M	US	SPXS	2025 Oct 29	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 66242	Starlink 35480	P      O  M	US	SPXS	2025 Oct 29	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
@@ -37324,7 +37324,7 @@
 67016	Starlink 36120	P      O  M	US	SPXS	2025 Dec 10	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 67017	Starlink 35498	P      O  M	US	SPXS	2025 Dec 10	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 67018	Starlink 36106	P      O  M	US	SPXS	2025 Dec 10	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-67019	Starlink 35688	P      L  M	US	SPXS	2025 Dec 10	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+67019	Starlink 35688	P      O  M	US	SPXS	2025 Dec 10	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 67020	Starlink 36172	P      O  M	US	SPXS	2025 Dec 10	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 67021	Starlink 36184	P      O  M	US	SPXS	2025 Dec 10	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 67022	Starlink 36209	P      O  M	US	SPXS	2025 Dec 10	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
@@ -39091,10 +39091,10 @@
 68828	Kosmos-2617	P	RU	MORF	2026 Apr 23	-	O	520		500	?	3.0	?	1.3		3.0	?	Cyl + 2 Pan?
 68829	Kosmos-2618	P	RU	MORF	2026 Apr 23	-	O	520		500	?	3.0	?	1.3		3.0	?	Cyl + 2 Pan?
 68830	MARS-1A	P	US	LUOUT	2026 Mar 30	-	O	5	?	5	?	0.3		0.1		0.3		Box
-68831	Xingwang Jishu SW 09-01	P      T  M	CN	ZXW	2026 Apr 24	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
-68832	Xingwang Jishu SW 09-02	P      T  M	CN	ZXW	2026 Apr 24	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
-68833	Xingwang Jishu SW 09-03	P      T  M	CN	ZXW	2026 Apr 24	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
-68834	Xingwang Jishu SW 09-04	P      T  M	CN	ZXW	2026 Apr 24	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
+68831	Xingwang Jishu SW 09-01	P      O  M	CN	ZXW	2026 Apr 24	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
+68832	Xingwang Jishu SW 09-02	P      O  M	CN	ZXW	2026 Apr 24	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
+68833	Xingwang Jishu SW 09-03	P      O  M	CN	ZXW	2026 Apr 24	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
+68834	Xingwang Jishu SW 09-04	P      O  M	CN	ZXW	2026 Apr 24	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
 68835	PRSC-EO3	P	PK	SUPA	2026 Apr 25	-	O	500	?	500	?	2.0	?	1.5	?	8.0	?	Box + 2 Pan
 68836	Bessa	P	P	LUSO	2026 Mar 30	-	O	15	?	15	?	0.4		0.2		0.4		Box
 68837	Progress MS-34	PP-H-V-	RU	RKKE	2026 Apr 25	2026 Apr 28 0000:46	DK	4910		4325		7.9		2.7		7.9		Cyl + Sphere + Cone + 2 Pan
@@ -39284,7 +39284,7 @@
 69021	Helios	P	GR	EMTECH	2026 May  3	-	O	8	?	8	?	0.3		0.2		0.3		Box
 69022	Hydra-3	P	E	AISTS	2026 May  3	-	O	10		10		0.3		0.1		0.5		Box+3 pan
 69023	QUBE-II	P	D	ZFT	2026 May  3	-	O	4		4		0.3		0.1		0.3		Box
-69024	Balkan-2	P	BGN	ENDUR	2026 May  3	-	O	32		32		0.4		0.2		0.6		Box+2 pan
+69024	Balkan-2	P	BG	ENDUR	2026 May  3	-	O	32		32		0.4		0.2		0.6		Box+2 pan
 69025	Starlink 37592	P      O  M	US	SPXS	2026 May  6	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 69026	Starlink 37637	P      O  M	US	SPXS	2026 May  6	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 69027	Starlink 37548	P      O  M	US	SPXS	2026 May  6	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
@@ -39337,7 +39337,7 @@
 69074	Qianfan Xingzuo 08-02	P      O  M	CN	YUANX	2026 May 12	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69075	Qianfan Xingzuo 08-03	P      O  M	CN	YUANX	2026 May 12	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69076	Qianfan Xingzuo 08-04	P      O  M	CN	YUANX	2026 May 12	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
-69077	Qianfan Xingzuo 08-05	P      T  M	CN	YUANX	2026 May 12	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
+69077	Qianfan Xingzuo 08-05	P      O  M	CN	YUANX	2026 May 12	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69078	Qianfan Xingzuo 08-06	P      O  M	CN	YUANX	2026 May 12	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69079	Qianfan Xingzuo 08-07	P      O  M	CN	YUANX	2026 May 12	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69080	Qianfan Xingzuo 08-08	P      O  M	CN	YUANX	2026 May 12	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
@@ -39367,7 +39367,7 @@
 69109	Qianfan Xingzuo 09-06	P      O  M	CN	YUANX	2026 May 17	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69110	Qianfan Xingzuo 09-07	P      O  M	CN	YUANX	2026 May 17	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69111	Qianfan Xingzuo 09-08	P      O  M	CN	YUANX	2026 May 17	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
-69112	Qianfan Xingzuo 09-09	P      O  M	CN	YUANX	2026 May 17	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
+69112	Qianfan Xingzuo 09-09	P      T  M	CN	YUANX	2026 May 17	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69113	Qianfan Xingzuo 09-10	P      O  M	CN	YUANX	2026 May 17	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69114	Qianfan Xingzuo 09-11	P      O  M	CN	YUANX	2026 May 17	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69115	Qianfan Xingzuo 09-12	P      O  M	CN	YUANX	2026 May 17	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
@@ -39575,10 +39575,10 @@
 69317	Starlink 37799	P      O  M	US	SPXS	2026 May 30	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 69318	Starlink 37802	P      O  M	US	SPXS	2026 May 30	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 69319	Starlink 37803	P      O  M	US	SPXS	2026 May 30	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-69320	Xingwang Jishu SW 10-01	P      T  M	CN	ZXW	2026 May 30	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
+69320	Xingwang Jishu SW 10-01	P      O  M	CN	ZXW	2026 May 30	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
 69321	Xingwang Jishu SW 10-02	P      O  M	CN	ZXW	2026 May 30	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
 69322	Xingwang Jishu SW 10-03	P      T  M	CN	ZXW	2026 May 30	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
-69323	Xingwang Jishu SW 10-04	P      T  M	CN	ZXW	2026 May 30	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
+69323	Xingwang Jishu SW 10-04	P      O  M	CN	ZXW	2026 May 30	-	O	300	?	300	?	2.5	?	0.8	?	2.5	?	Box + 2 Pan
 69324	deb Perspektiva-KM?	D   XI	RU	RKKE	2024 Feb 15	2026 Aug 15	R	0		0		0.1		0.1		0.1		Irr
 69325	Qianfan Xingzuo 10-01	P      O  M	CN	YUANX	2026 Jun  1	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69326	Qianfan Xingzuo 10-02	P      O  M	CN	YUANX	2026 Jun  1	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
@@ -39667,7 +39667,7 @@
 69409	Qianfan Xingzuo 12-09	P      O  M	CN	YUANX	2026 Jun  5	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69410	Qianfan Xingzuo 12-10	P      O  M	CN	YUANX	2026 Jun  5	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69411	Qianfan Xingzuo 12-11	P      O  M	CN	YUANX	2026 Jun  5	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
-69412	Qianfan Xingzuo 12-12	P      O  M	CN	YUANX	2026 Jun  5	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
+69412	Qianfan Xingzuo 12-12	P      T  M	CN	YUANX	2026 Jun  5	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69413	Qianfan Xingzuo 12-13	P      O  M	CN	YUANX	2026 Jun  5	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69414	Qianfan Xingzuo 12-14	P      O  M	CN	YUANX	2026 Jun  5	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69415	Qianfan Xingzuo 12-15	P      O  M	CN	YUANX	2026 Jun  5	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
@@ -39840,7 +39840,7 @@
 69590	SpaceMobile-009	P	US	ASTS	2026 Jun 17	-	O	5850		5830		1.6		4.3		15.0		Cyl + 2 pan + plate
 69591	SpaceMobile-010	P	US	ASTS	2026 Jun 17	-	O	5850		5830		1.6		4.3		15.0		Cyl + 2 pan + plate
 69592	Kuiper-00423	P      O  M	US	KUIP	2026 Jun 17	-	O	490	?	490	?	1.8	?	0.7	?	5.0	?	Box + 2 pan?
-69593	Kuiper-00428	P      T  M	US	KUIP	2026 Jun 17	-	O	490	?	490	?	1.8	?	0.7	?	5.0	?	Box + 2 pan?
+69593	Kuiper-00428	P      O  M	US	KUIP	2026 Jun 17	-	O	490	?	490	?	1.8	?	0.7	?	5.0	?	Box + 2 pan?
 69594	Kuiper-00481	P      O  M	US	KUIP	2026 Jun 17	-	O	490	?	490	?	1.8	?	0.7	?	5.0	?	Box + 2 pan?
 69595	Kuiper-00490	P      O  M	US	KUIP	2026 Jun 17	-	O	490	?	490	?	1.8	?	0.7	?	5.0	?	Box + 2 pan?
 69596	Kuiper-00493	P      O  M	US	KUIP	2026 Jun 17	-	O	490	?	490	?	1.8	?	0.7	?	5.0	?	Box + 2 pan?
@@ -39931,7 +39931,7 @@
 69681	Starlink 37992	P      O  M	US	SPXS	2026 Jun 25	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 69682	Starlink 37997	P      O  M	US	SPXS	2026 Jun 25	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 69683	Starlink 37990	P      O  M	US	SPXS	2026 Jun 25	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-69684	Starlink 37951	P      D  M	US	SPXS	2026 Jun 25	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+69684	Starlink 37951	P      A  M	US	SPXS	2026 Jun 25	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 69685	Starlink 37957	P      O  M	US	SPXS	2026 Jun 25	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 69686	Starlink 37968	P      O  M	US	SPXS	2026 Jun 25	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 69687	Starlink 37977	P      O  M	US	SPXS	2026 Jun 25	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
@@ -39973,7 +39973,7 @@
 69723	Starlink 38007	P      O  M	US	SPXS	2026 Jun 28	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 69724	Starlink 38008	P      O  M	US	SPXS	2026 Jun 28	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 69725	Starlink 38021	P      O  M	US	SPXS	2026 Jun 28	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-69726	Starlink 38015	P      D  M	US	SPXS	2026 Jun 28	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+69726	Starlink 38015	P      A  M	US	SPXS	2026 Jun 28	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 69727	Starlink 38010	P      D  M	US	SPXS	2026 Jun 28	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 69728	SXM-11	P   G	US	SIRX	2026 Jun 29	-	O	7000	?	3500	?	8.2		5.6		30.0	?	Box+2 panels
 69729	deb Starlink-34343	D  P	US	SPXS	2025 May 27	2026 Jun 26	R	0		0		0.0		0.0		0.0		-
@@ -40047,15 +40047,15 @@
 69797	Proves-Alcyone	P    D  ?	US	COL	2026 Apr 11	-	O	1		1		0.1		0.1		0.1		Box
 69798	Proves-Atlas	P    D  ?	US	NEU	2026 Apr 11	-	O	1		1		0.1		0.1		0.1		Box
 69799	Coconut	P    D  ?	US	ASU	2026 Apr 11	-	O	1		1		0.1		0.1		0.1		Box
-69800	Qianfan Xingzuo 13-01	P      A  M	CN	YUANX	2026 Jul  4	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
+69800	Qianfan Xingzuo 13-01	P      O  M	CN	YUANX	2026 Jul  4	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69801	Qianfan Xingzuo 13-02	P      A  M	CN	YUANX	2026 Jul  4	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
-69802	Qianfan Xingzuo 13-03	P      A  M	CN	YUANX	2026 Jul  4	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
-69803	Qianfan Xingzuo 13-04	P      O  M	CN	YUANX	2026 Jul  4	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
-69804	Qianfan Xingzuo 13-05	P      O  M	CN	YUANX	2026 Jul  4	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
+69802	Qianfan Xingzuo 13-03	P      O  M	CN	YUANX	2026 Jul  4	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
+69803	Qianfan Xingzuo 13-04	P      T  M	CN	YUANX	2026 Jul  4	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
+69804	Qianfan Xingzuo 13-05	P      T  M	CN	YUANX	2026 Jul  4	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69805	Qianfan Xingzuo 13-06	P      A  M	CN	YUANX	2026 Jul  4	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
-69806	Qianfan Xingzuo 13-07	P      D  M	CN	YUANX	2026 Jul  4	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
+69806	Qianfan Xingzuo 13-07	P      O  M	CN	YUANX	2026 Jul  4	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69807	Qianfan Xingzuo 13-08	P      D  M	CN	YUANX	2026 Jul  4	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
-69808	Qianfan Xingzuo 13-09	P      O  M	CN	YUANX	2026 Jul  4	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
+69808	Qianfan Xingzuo 13-09	P      T  M	CN	YUANX	2026 Jul  4	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69809	Qianfan Xingzuo 13-10	P      A  M	CN	YUANX	2026 Jul  4	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69810	Qianfan Xingzuo 13-11	P      D  M	CN	YUANX	2026 Jul  4	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
 69811	Qianfan Xingzuo 13-12	P      A  M	CN	YUANX	2026 Jul  4	-	O	267	?	267	?	0.3	?	3.0	?	10.0	?	Box+pan
@@ -40150,7 +40150,7 @@
 69900	SPEAR-1A	P	US	NRL	2026 Jul  7	-	O	11		11		0.3		0.2		0.5		Box + 2 pan
 69901	R5-S9	P	US	JSC	2026 Jul  7	-	O	10	?	10	?	0.3		0.1		0.3		Box
 69902	Cuby-1	P	D	S4/ZFT	2026 Jul  7	-	O	12		12		0.4		0.2		0.4		Box
-69903	Balkan-3	P	BGN	ENDUR	2026 Jul  7	-	O	32		32		0.4		0.2		0.6		Box+2 pan
+69903	Balkan-3	P	BG	ENDUR	2026 Jul  7	-	O	32		32		0.4		0.2		0.6		Box+2 pan
 69904	Kita-53	P	US	SONYC	2026 Jul  7	-	O	47		47		0.6		0.3		0.6		Box
 69905	Lemur-2-Alex-Fulton	P	US	SPIRE	2026 Jul  7	-	O	10		10		0.3		0.2		0.3		Box
 69906	TOM-3	P	D	ZFT	2026 Jul  7	-	O	5		5		0.3		0.1		0.3		Box

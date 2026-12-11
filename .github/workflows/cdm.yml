@@ -15,7 +15,7 @@ concurrency:
 jobs:
   cdm:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -23,11 +23,19 @@ jobs:
           node-version: 20
       - name: 근접접근 수집
         run: node scripts/cdm.mjs
+      - name: Waterfall 이력 누적 (근접접근 변화 + 정지궤도 경도)
+        if: ${{ !cancelled() }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/waterfall.mjs
       - name: 결과 저장
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/cdm.json data/cdm-status.json 2>/dev/null || true
+          for f in data/cdm.json data/cdm-status.json data/cdm-history.json data/geo-history.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
           if git diff --cached --quiet; then
             echo "변경 없음"
           else

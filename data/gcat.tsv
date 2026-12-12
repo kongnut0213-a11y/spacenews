@@ -1,5 +1,5 @@
 #Satcat	Name	Type	State	Owner	LDate	DDate	Status	Mass	MassFlag	DryMass	DryFlag	Length	LFlag	Diameter	DFlag	Span	SpanFlag	Shape
-# Updated 2026 Dec 10 0055:10
+# Updated 2026 Dec 11 2305:54
 00005	Vanguard I	P	US	NRL	1958 Mar 17	-	O	2		2		0.1		0.1		0.1		Sphere
 00011	Vanguard II	P	US	BSC	1959 Feb 17	-	O	10		10		0.5		0.5		0.5		Sphere
 00012	Vanguard SLV-4 Stage 3	R3	US	BSC	1959 Feb 17	-	O	195		22		1.5		0.7		1.5		Cyl
@@ -8463,7 +8463,7 @@
 29767	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 29769	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 29770	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
-29771	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
+29771	deb FY-1C	D  W	CN	CASC	1999 May 10	2026 Dec  8	R	0		0		0.0		0.0		0.0		-
 29772	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 29773	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 29774	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
@@ -11842,7 +11842,7 @@
 35378	CZ-4B sep motor cover?	C  F	CN	CNSA	2006 Oct 23	-	O	0		0		0.0		0.0		0.0		-
 35379	CZ-4B sep motor cover?	C  F	CN	CNSA	2003 Oct 21	-	O	0		0		0.0		0.0		0.0		-
 35380	deb CZ-4B	C  X	CN	CNSA	2003 Oct 21	2023 Feb  9	R	0		0		0.0		0.0		0.0		-
-35381	CZ-4B sep motor cover?	C  F	CN	CNSA	2003 Oct 21	-	O	0		0		0.0		0.0		0.0		-
+35381	CZ-4B sep motor cover?	C  F	CN	CNSA	2003 Oct 21	2026 Dec  6	R	0		0		0.0		0.0		0.0		-
 35382	deb CZ-4B?	C  X	CN	CNSA	2003 Oct 21	-	O	0		0		0.0		0.0		0.0		-
 35383	deb CZ-4B	C  X	CN	CNSA	2003 Oct 21	-	O	0		0		0.0		0.0		0.0		-
 35387	deb ZY-1 01	D  B	CN	CNSA	1999 Oct 14	-	O	0		0		0.0		0.0		0.0		-
@@ -28835,7 +28835,7 @@
 58315	Flock 4q-6	P	US	PLAN	2023 Nov 11	2025 Nov 27	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 58316	Flock 4q-34	P	US	PLAN	2023 Nov 11	2026 Jul 17	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 58317	KAFASAT	P	KR	KAFA	2023 Nov 11	2025 Apr  4	R	4		4		0.3		0.1		0.3	?	Box
-58318	Flock 4q-7	P	US	PLAN	2023 Nov 11	-	O	5.700		5.700		0.3		0.1		0.3		Box+2 pan
+58318	Flock 4q-7	P	US	PLAN	2023 Nov 11	2026 Dec  8	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 58319	Flock 4q-15	P	US	PLAN	2023 Nov 11	2026 Jun  1	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 58320	Flock 4q-2	P	US	PLAN	2023 Nov 11	-	O	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 58321	ProtoMethee	P	F	PROM	2023 Nov 11	-	O	30	?	30	?	0.4		0.2		0.4		Box + 2 pan
@@ -32202,7 +32202,7 @@
 61741	SITRO-AIS-24	P	RU	SITRO	2024 Nov  4	-	O	3		3		0.3		0.1		0.3		Box
 61742	SITRO-AIS-23	P	RU	SITRO	2024 Nov  4	-	O	3		3		0.3		0.1		0.3		Box
 61743	SITRO-AIS-13	P	RU	SITRO	2024 Nov  4	-	O	3		3		0.3		0.1		0.3		Box
-61745	Polytech Univers-5	P	RU	SPBPU	2024 Nov  4	-	O	5.070		5.070		0.3		0.1		0.3		Box
+61745	Polytech Univers-5	P	RU	SPBPU	2024 Nov  4	2026 Dec  7	R	5.070		5.070		0.3		0.1		0.3		Box
 61746	Colibri-S	P	RU	SNIU	2024 Nov  4	-	O	3		3		0.3		0.1		0.3		Box
 61747	Polytech Univers-4	P	RU	SPBPU	2024 Nov  4	-	O	5.070		5.070		0.3		0.1		0.3		Box
 61748	SITRO-AIS-44	P	RU	SITRO	2024 Nov  4	2026 Oct  8	R	3		3		0.3		0.1		0.3		Box
@@ -32228,7 +32228,7 @@
 61772	Hyperview-1G	P	RU	SNIU	2024 Nov  4	2026 Aug 18	R	10		10		0.3		0.2		0.3		Box
 61773	SITRO-AIS-47	P	RU	SITRO	2024 Nov  4	-	O	3		3		0.3		0.1		0.3		Box
 61774	SITRO-AIS-46	P	RU	SITRO	2024 Nov  4	-	O	3		3		0.3		0.1		0.3		Box
-61776	SITRO-AIS-40	P	RU	SITRO	2024 Nov  4	-	O	3		3		0.3		0.1		0.3		Box
+61776	SITRO-AIS-40	P	RU	SITRO	2024 Nov  4	2026 Dec  7	R	3		3		0.3		0.1		0.3		Box
 61778	SITRO-AIS-39	P	RU	SITRO	2024 Nov  4	-	O	3		3		0.3		0.1		0.3		Box
 61779	Al'tair	P	RU	MGU	2024 Nov  4	-	O	10		10		0.3		0.2		0.3		Box
 61780	SITRO-AIS-37	P	RU	SITRO	2024 Nov  4	-	O	3		3		0.3		0.1		0.3		Box

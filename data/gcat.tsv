@@ -1,5 +1,5 @@
 #Satcat	Name	Type	State	Owner	LDate	DDate	Status	Mass	MassFlag	DryMass	DryFlag	Length	LFlag	Diameter	DFlag	Span	SpanFlag	Shape
-# Updated 2026 Dec 11 2305:54
+# Updated 2026 Dec 14 0012:03
 00005	Vanguard I	P	US	NRL	1958 Mar 17	-	O	2		2		0.1		0.1		0.1		Sphere
 00011	Vanguard II	P	US	BSC	1959 Feb 17	-	O	10		10		0.5		0.5		0.5		Sphere
 00012	Vanguard SLV-4 Stage 3	R3	US	BSC	1959 Feb 17	-	O	195		22		1.5		0.7		1.5		Cyl
@@ -8037,7 +8037,7 @@
 28706	deb S3M	D  P	RU	RVSNR	1990 Feb 27	-	O	0		0		0.0		0.0		0.0		-
 28707	Ekspress AM-3	P   G	RU	KS	2005 Jun 24	-	O	2555		2200	?	2.0		2.0		27.0		Cyl + 2 Pan
 28737	Shi Jian 7	P	CN	CASC	2005 Jul  5	-	O	1000	?	1000	?	1.4	?	1.4	?	8.6	?	Box + 2 Pan
-28738	CZ-2D Y6 Stage 2	R2	CN	CASC	2005 Jul  5	-	O	4006		4006		8.0		3.3		8.0		Cyl
+28738	CZ-2D Y6 Stage 2	R2	CN	CASC	2005 Jul  5	2026 Dec 12?	R	4006		4006		8.0		3.3		8.0		Cyl
 28739	CZ-2D Stage 2 motor cover	C  F	CN	CASC	2005 Jul  5	2023 Jan 14	R	1		1		0.2		0.2		0.2		Cone
 28740	CZ-2D Stage 2 motor cover	C  F	CN	CASC	2005 Jul  5	2024 Jan 12	R	1		1		0.2		0.2		0.2		Cone
 28742	CZ-2D Stage 2 motor cover	C  F	CN	CASC	2005 Jul  5	2023 Oct 11	R	1		1		0.2		0.2		0.2		Cone
@@ -18627,7 +18627,7 @@
 45372	Starlink 1288	P      R+ M	US	SPXS	2020 Mar 18	2024 Sep  7 1300?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45373	Starlink 1295	P      R  M	US	SPXS	2020 Mar 18	2025 Apr 19 2340	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45374	Starlink 1300	P      L  M	US	SPXS	2020 Mar 18	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-45375	Starlink 1302	P      R  M	US	SPXS	2020 Mar 18	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+45375	Starlink 1302	P      R  M	US	SPXS	2020 Mar 18	2026 Dec 12 1507	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45376	Starlink 1304	P      R  M	US	SPXS	2020 Mar 18	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45377	Starlink 1305	P      R  M	US	SPXS	2020 Mar 18	2026 Oct 20 0325	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45378	Starlink 1310	P      R+ M	US	SPXS	2020 Mar 18	2024 Jul 26	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -28440,7 +28440,7 @@
 57918	Starlink 30499	P      O  M	US	SPXS	2023 Sep 24	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57919	Starlink 30496	P      O  M	US	SPXS	2023 Sep 24	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57920	Starlink 30485	P      O  M	US	SPXS	2023 Sep 24	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
-57921	Starlink 30492	P      L  M	US	SPXS	2023 Sep 24	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
+57921	Starlink 30492	P      R  M	US	SPXS	2023 Sep 24	2026 Dec 11 2003	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57922	Starlink 30490	P      F rM	US	SPXS	2023 Sep 24	2023 Oct  1 1927	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57923	Starlink 30440	P      O  M	US	SPXS	2023 Sep 24	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57924	Starlink 30487	P      O  M	US	SPXS	2023 Sep 24	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
@@ -29186,7 +29186,7 @@
 58669	Starlink 31128	P      O  M	US	SPXS	2023 Dec 29	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 58670	Starlink 31083	P      O  M	US	SPXS	2023 Dec 29	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 58671	Starlink 30828	P      O  M	US	SPXS	2023 Dec 29	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
-58672	Starlink 31104	P      R  M	US	SPXS	2023 Dec 29	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
+58672	Starlink 31104	P      R  M	US	SPXS	2023 Dec 29	2026 Dec 12 1003	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 58673	Starlink 31131	P      O  M	US	SPXS	2023 Dec 29	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 58674	Starlink 31124	P      O  M	US	SPXS	2023 Dec 29	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 58675	Starlink 31126	P      O  M	US	SPXS	2023 Dec 29	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan

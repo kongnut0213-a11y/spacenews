@@ -1,0 +1,40 @@
+name: 발사 항행경보 수집
+
+on:
+  schedule:
+    - cron: "47 */3 * * *"   # 3시간마다 (UTC 기준 47분, TLE·근접접근 수집과 엇갈림)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect          # 뉴스·TLE·근접접근 수집과 같은 그룹: 동시에 커밋하지 않도록 차례로 실행
+  cancel-in-progress: false
+
+jobs:
+  navwarn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 20
+      - name: 항행경보 수집 (해상보안청 NAVAREA XI·NAVTEX, NGA)
+        run: node scripts/navwarn.mjs
+      - name: 결과 저장
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in data/navwarn.json data/navwarn-status.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+          else
+            git commit -m "navwarn: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase --autostash
+            git push
+          fi

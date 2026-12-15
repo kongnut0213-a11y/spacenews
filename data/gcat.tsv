@@ -1,5 +1,5 @@
 #Satcat	Name	Type	State	Owner	LDate	DDate	Status	Mass	MassFlag	DryMass	DryFlag	Length	LFlag	Diameter	DFlag	Span	SpanFlag	Shape
-# Updated 2026 Dec 14 0012:03
+# Updated 2026 Dec 14 2052:57
 00005	Vanguard I	P	US	NRL	1958 Mar 17	-	O	2		2		0.1		0.1		0.1		Sphere
 00011	Vanguard II	P	US	BSC	1959 Feb 17	-	O	10		10		0.5		0.5		0.5		Sphere
 00012	Vanguard SLV-4 Stage 3	R3	US	BSC	1959 Feb 17	-	O	195		22		1.5		0.7		1.5		Cyl
@@ -18868,7 +18868,7 @@
 45672	Starlink 1455	P      R  M	US	SPXS	2020 Jun  4	2024 Oct  4 2312	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45673	Starlink 1456	P      R  M	US	SPXS	2020 Jun  4	2026 Nov 24	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45674	Starlink 1457	P      R  M	US	SPXS	2020 Jun  4	2026 May 21	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-45675	Starlink 1458	P      R  M	US	SPXS	2020 Jun  4	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+45675	Starlink 1458	P      R  M	US	SPXS	2020 Jun  4	2026 Dec 13 2024	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45676	Starlink 1460	P      L  M	US	SPXS	2020 Jun  4	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45677	Starlink 1392	P      L  M	US	SPXS	2020 Jun  4	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45678	Starlink 1393	P      R  M	US	SPXS	2020 Jun  4	2025 Mar  7 0415?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -21203,7 +21203,7 @@
 48563	Starlink 2188	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48564	Starlink 2190	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48565	Starlink 2191	P      R  M	US	SPXS	2021 May 15	2025 Jul 30 1545?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-48566	Starlink 2214	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+48566	Starlink 2214	P      R  M	US	SPXS	2021 May 15	2026 Dec 14 0330?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48567	Starlink 2215	P      R+ M	US	SPXS	2021 May 15	2024 May 22 1514	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48568	Starlink 2217	P      L  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 48569	Starlink 2219	P      R  M	US	SPXS	2021 May 15	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan

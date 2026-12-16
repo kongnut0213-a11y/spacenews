@@ -1,5 +1,5 @@
 #Satcat	Name	Type	State	Owner	LDate	DDate	Status	Mass	MassFlag	DryMass	DryFlag	Length	LFlag	Diameter	DFlag	Span	SpanFlag	Shape
-# Updated 2026 Dec 14 2052:57
+# Updated 2026 Dec 15 2246:39
 00005	Vanguard I	P	US	NRL	1958 Mar 17	-	O	2		2		0.1		0.1		0.1		Sphere
 00011	Vanguard II	P	US	BSC	1959 Feb 17	-	O	10		10		0.5		0.5		0.5		Sphere
 00012	Vanguard SLV-4 Stage 3	R3	US	BSC	1959 Feb 17	-	O	195		22		1.5		0.7		1.5		Cyl
@@ -35933,8 +35933,8 @@
 65586	Progress MS-32	PP-H-V-	RU	RKKE	2025 Sep 11	2025 Sep 13 1723	DK	4909		4325		7.9		2.7		7.9		Cyl + Sphere + Cone + 2 Pan
 65587	Soyuz-2-1a No. 079 Blok-I	R3	RU	RVSNR	2025 Sep 11	2025 Sep 15	R	2350		2350		6.7		2.7		6.7		Cyl
 65588	Nusantara Lima	P   G	ID	PSNT	2025 Sep 12	-	O	7800		4500	?	7.0	?	3.3	?	35.0	?	Box+2 pan
-65589	Kosmos-2596	P	RU	MOZHA	2025 Sep 13	-	O	20		20	?	0.3	?	0.1	?	0.3	?	Box?
-65590	Kosmos-2595	P	RU	VVKOV/IACG	2025 Sep 13	-	O	974		800	?	2.0	?	1.0	?	5.0	?	Box + 2 Pan
+65589	Kosmos-2595	P	RU	MOZHA	2025 Sep 13	-	O	20		20	?	0.3	?	0.1	?	0.3	?	Box?
+65590	Kosmos-2596	P	RU	VVKOV/IACG	2025 Sep 13	-	O	974		800	?	2.0	?	1.0	?	5.0	?	Box + 2 Pan
 65591	Fregat No. 112-22	R4	RU	NPOLO	2025 Sep 13	-	O	6600		1000		1.7		3.3		3.3		Irr
 65592	Starlink 35267	P      O  M	US	SPXS	2025 Sep 13	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 65593	Starlink 35269	P      O  M	US	SPXS	2025 Sep 13	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
@@ -37973,7 +37973,7 @@
 67682	Kosmos-2608	P	RU	VVKOV	2026 Feb  5	-	O	500	?	500	?	3.0	?	1.3		3.0	?	Cyl + 2 Pan?
 67683	KNACKSAT-2	P    D	T	KMUTNB/KYUT	2025 Oct 26	-	O	3		3		0.3		0.1		0.3		Box
 67684	CORAL	P    D	I	ROSAP	2025 Oct 26	2026 Aug  1	R	2		2		0.2		0.1		0.2		Box
-67685	Gxiba-1	P    D	MX	UPAEP	2025 Oct 26	-	O	1		1		0.1		0.1		0.1		Box
+67685	Gxiba-1	P    D	MX	UPAEP	2025 Oct 26	2026 Dec 12	R	1		1		0.1		0.1		0.1		Box
 67686	UiTMSAT-2	P    D	MY	UITM	2025 Oct 26	2026 Oct 22	R	1		1		0.1		0.1		0.1		Box
 67687	LEOPARD	P    D	J	KYUT	2025 Oct 26	2026 Nov  3	R	3		3		0.3		0.1		0.7		Box+ 2 pan
 67688	Teruteru	P    D	J	HUS	2025 Oct 26	2026 Nov 12	R	1		1		0.1		0.1		0.1		Box

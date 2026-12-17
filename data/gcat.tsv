@@ -1,5 +1,5 @@
 #Satcat	Name	Type	State	Owner	LDate	DDate	Status	Mass	MassFlag	DryMass	DryFlag	Length	LFlag	Diameter	DFlag	Span	SpanFlag	Shape
-# Updated 2026 Dec 16 1650:12
+# Updated 2026 Dec 17 2248:55
 00005	Vanguard I	P	US	NRL	1958 Mar 17	-	O	2		2		0.1		0.1		0.1		Sphere
 00011	Vanguard II	P	US	BSC	1959 Feb 17	-	O	10		10		0.5		0.5		0.5		Sphere
 00012	Vanguard SLV-4 Stage 3	R3	US	BSC	1959 Feb 17	-	O	195		22		1.5		0.7		1.5		Cyl
@@ -5730,7 +5730,7 @@
 22566	Zenit-2 65-614 Stage 2	R2	RU	VKS	1993 Mar 26	-	O	9000		9000		11.1		3.9		11.1		Cyl
 22567	deb Start	C  X	RU	RVSNR	1993 Mar 25	-	O	0		0		0.0		0.0		0.0		-
 22568	deb Start	C  X	RU	RVSNR	1993 Mar 25	-	O	0		0		0.0		0.0		0.0		-
-22571	deb 11S772	D  P	RU	RVSNR	1992 Dec 25	-	O	0		0		0.0		0.0		0.0		-
+22571	deb 11S772	D  P	RU	RVSNR	1992 Dec 25	2026 Dec 14	R	0		0		0.0		0.0		0.0		-
 22574	deb 11S772	D  P	RU	RVSNR	1992 Dec 25	-	O	0		0		0.0		0.0		0.0		-
 22575	Sep Motor Cover	C  F	RU	VKS	1993 Mar 26	-	O	1	?	1	?	0.0		1.0	?	1.0	?	Cone
 22576	Sep Motor Cover	C  F	RU	VKS	1993 Mar 26	-	O	1	?	1	?	0.0		1.0	?	1.0	?	Cone
@@ -6763,7 +6763,7 @@
 25927	Blok DM3 No. 18L	R4	RU	KHRR	1999 Sep 26	-	O	17610		2560		7.1		3.7		7.1		Cyl
 25928	deb Ariane V42	D  P	F	AE	1991 Mar  2	-	O	0		0		0.0		0.0		0.0		-
 25931	deb FTV 1352	D  J	US	AFSMC	1966 Aug 19	-	O	0		0		0.0		0.0		0.0		-
-25932	deb FTV 1352	D  J	US	AFSMC	1966 Aug 19	-	O	0		0		0.0		0.0		0.0		-
+25932	deb FTV 1352	D  J	US	AFSMC	1966 Aug 19	-	OX	0		0		0.0		0.0		0.0		-
 25933	GPS IIR-3	P	US	AFSMC	1999 Oct  7	-	O	1077		910		1.5		1.9		19.3		Box + 2 Pan
 25936	deb CZ-3 Y3	D  P	CN	MAI2	1986 Feb  1	-	O	0		0		0.0		0.0		0.0		-
 25937	DirecTV 1R	P   G	US	DTV	1999 Oct 10	-	O	3447		1800	?	4.0		2.7		26.0		Box + 2 Pan
@@ -8260,7 +8260,7 @@
 29178	deb FW4S 20038	D  P	US	LARCN	1965 Aug 10	-	O	0		0		0.0		0.0		0.0		-
 29180	NNS O-12 insulation?	D  J	US	NAVAIR	1967 Apr 14	2023 Oct 21	R	0		0		0.0		0.0		0.0		-
 29181	deb FW4D	D  X	US	GSFC	1968 Jan 11	-	O	0		0		0.0		0.0		0.0		-
-29182	deb FW4D	D  X	US	GSFC	1968 Jan 11	-	O	0		0		0.0		0.0		0.0		-
+29182	deb FW4D	D  X	US	GSFC	1968 Jan 11	-	OX	0		0		0.0		0.0		0.0		-
 29183	deb FW4D	D  X	US	GSFC	1968 Jan 11	-	O	0		0		0.0		0.0		0.0		-
 29184	deb FW4D	D  X	US	GSFC	1968 Jan 11	-	O	0		0		0.0		0.0		0.0		-
 29185	deb FW4D	D  X	US	GSFC	1968 Jan 11	-	O	0		0		0.0		0.0		0.0		-
@@ -10417,7 +10417,7 @@
 32314	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 32315	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 32316	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
-32317	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
+32317	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 32319	deb FY-1C	D  W	CN	CASC	1999 May 10	2023 Dec 28	R	0		0		0.0		0.0		0.0		-
 32320	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 32322	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
@@ -12729,7 +12729,7 @@
 36996	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 36997	deb FY-1C	D  W	CN	CASC	1999 May 10	2024 May 12	R	0		0		0.0		0.0		0.0		-
 36999	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
-37001	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
+37001	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 37003	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 37005	deb FY-1C	D  W	CN	CASC	1999 May 10	2023 May 11	R	0		0		0.0		0.0		0.0		-
 37006	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
@@ -12744,7 +12744,7 @@
 37018	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 37019	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 37021	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
-37022	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
+37022	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 37024	deb FY-1C	D  W	CN	CASC	1999 May 10	2023 Jul  7	R	0		0		0.0		0.0		0.0		-
 37025	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
 37026	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
@@ -12967,7 +12967,7 @@
 37409	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
 37410	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
 37411	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
-37412	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
+37412	deb FY-1C	D  W	CN	CASC	1999 May 10	2025 Apr 16	R	0		0		0.0		0.0		0.0		-
 37413	deb FY-1C	D  W	CN	CASC	1999 May 10	2024 May 17	R	0		0		0.0		0.0		0.0		-
 37414	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
 37415	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
@@ -13182,7 +13182,7 @@
 37696	deb FY-1C	D  W	CN	CASC	1999 May 10	2023 Aug 15	R	0		0		0.0		0.0		0.0		-
 37697	deb FY-1C	D  W	CN	CASC	1999 May 10	2023 Jul  7	R	0		0		0.0		0.0		0.0		-
 37698	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
-37699	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
+37699	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 37700	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
 37701	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 37702	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
@@ -13476,7 +13476,7 @@
 38157	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 38158	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 38159	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
-38160	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
+38160	deb FY-1C	D  W	CN	CASC	1999 May 10	2026 Nov  3	R	0		0		0.0		0.0		0.0		-
 38162	deb FY-1C	D  W	CN	CASC	1999 May 10	2025 Feb 20	R	0		0		0.0		0.0		0.0		-
 38163	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 38165	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
@@ -13750,7 +13750,7 @@
 38515	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
 38516	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 38517	deb FY-1C	D  W	CN	CASC	1999 May 10	2024 Aug 12	R	0		0		0.0		0.0		0.0		-
-38518	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
+38518	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 38519	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 38521	deb Transit VBN-1	D  J	US	NAVAIR	1963 Sep 28	-	O	0		0		0.0		0.0		0.0		-
 38522	deb Transit VBN-1	D  J	US	NAVAIR	1963 Sep 28	2024 May?	R	0		0		0.0		0.0		0.0		-
@@ -14495,7 +14495,7 @@
 39694	deb S3M	D  P	RU	RVSN	1991 Feb 12	-	O	0		0		0.0		0.0		0.0		-
 39695	deb S3M	D  P	RU	RVSN	1991 Feb 12	-	O	0		0		0.0		0.0		0.0		-
 39696	deb S3M	D  P	RU	RVSN	1991 Feb 12	-	O	0		0		0.0		0.0		0.0		-
-39697	deb S3M	D  P	RU	RVSN	1991 Feb 12	-	O	0		0		0.0		0.0		0.0		-
+39697	deb S3M	D  P	RU	RVSN	1991 Feb 12	-	OX	0		0		0.0		0.0		0.0		-
 39698	deb S3M	D  P	RU	RVSN	1991 Feb 12	-	O	0		0		0.0		0.0		0.0		-
 39699	deb S3M	D  P	RU	RVSN	1991 Feb 12	-	O	0		0		0.0		0.0		0.0		-
 39700	deb S3M	D  P	RU	RVSN	1991 Feb 12	-	O	0		0		0.0		0.0		0.0		-
@@ -15460,7 +15460,7 @@
 40998	deb Iridium 33	D  I	US	IRIDS	1997 Sep 14	-	O	0		0		0.0		0.0		0.0		-
 40999	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 41000	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
-41001	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
+41001	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 41002	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 41003	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 41004	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
@@ -16307,7 +16307,7 @@
 42107	deb Kosmos-1275	D  B	RU	GUKOS	1981 Jun  4	-	O	0		0		0.0		0.0		0.0		-
 42108	deb Kosmos-1275	D  B	RU	GUKOS	1981 Jun  4	-	OX	0		0		0.0		0.0		0.0		-
 42109	deb Kosmos-1275	D  B	RU	GUKOS	1981 Jun  4	-	O	0		0		0.0		0.0		0.0		-
-42110	deb Kosmos-1275	D  B	RU	GUKOS	1981 Jun  4	-	OX	0		0		0.0		0.0		0.0		-
+42110	deb Kosmos-1275	D  B	RU	GUKOS	1981 Jun  4	-	O	0		0		0.0		0.0		0.0		-
 42111	deb Kosmos-1275	D  B	RU	GUKOS	1981 Jun  4	-	O	0		0		0.0		0.0		0.0		-
 42112	deb Kosmos-1275	D  B	RU	GUKOS	1981 Jun  4	-	O	0		0		0.0		0.0		0.0		-
 42113	deb Kosmos-1275	D  B	RU	GUKOS	1981 Jun  4	-	O	0		0		0.0		0.0		0.0		-
@@ -16642,7 +16642,7 @@
 42459	deb CZ-3B Y13	D  P	CN	CASC	2010 Sep  4	-	O	0		0		0.0		0.0		0.0		-
 42460	deb CZ-3B Y13	D  P	CN	CASC	2010 Sep  4	-	O	0		0		0.0		0.0		0.0		-
 42461	deb CZ-3B Y13	D  P	CN	CASC	2010 Sep  4	-	O	0		0		0.0		0.0		0.0		-
-42462	deb CZ-3B Y13	D  P	CN	CASC	2010 Sep  4	-	O	0		0		0.0		0.0		0.0		-
+42462	deb CZ-3B Y13	D  P	CN	CASC	2010 Sep  4	-	OX	0		0		0.0		0.0		0.0		-
 42463	deb CZ-3B Y13	D  P	CN	CASC	2010 Sep  4	-	O	0		0		0.0		0.0		0.0		-
 42464	deb CZ-3B Y13	D  P	CN	CASC	2010 Sep  4	-	O	0		0		0.0		0.0		0.0		-
 42465	deb CZ-3B Y13	D  P	CN	CASC	2010 Sep  4	-	O	0		0		0.0		0.0		0.0		-
@@ -18872,7 +18872,7 @@
 45676	Starlink 1460	P      L  M	US	SPXS	2020 Jun  4	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45677	Starlink 1392	P      L  M	US	SPXS	2020 Jun  4	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45678	Starlink 1393	P      R  M	US	SPXS	2020 Jun  4	2025 Mar  7 0415?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-45679	Starlink 1394	P      R  M	US	SPXS	2020 Jun  4	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+45679	Starlink 1394	P      R  M	US	SPXS	2020 Jun  4	2025 Dec 17 0548	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45680	Starlink 1395	P      R  M	US	SPXS	2020 Jun  4	2025 Apr 26 0155	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45681	Starlink 1396	P      M* M	US	SPXS	2020 Jun  4	2024 Jul  6 1418	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45682	Starlink 1397	P      R  M	US	SPXS	2020 Jun  4	2025 May  5 0115	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -18941,7 +18941,7 @@
 45756	Starlink 1484	P      M+ M	US	SPXS	2020 Jun 13	2026 Mar 22	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45757	Starlink 1486	P      M  M	US	SPXS	2020 Jun 13	2025 Jan  4 0653	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45758	Starlink 1487	P      M+ M	US	SPXS	2020 Jun 13	2025 Aug 27	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-45759	Starlink 1493	P      R  M	US	SPXS	2020 Jun 13	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+45759	Starlink 1493	P      R  M	US	SPXS	2020 Jun 13	2026 Dec 16 0009	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45760	Starlink 1494	P      R  M	US	SPXS	2020 Jun 13	2026 Jun 15	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45762	Starlink 1499	P      M+bM	US	SPXS	2020 Jun 13	2024 Dec 19?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45764	Starlink 1502	P      R  M	US	SPXS	2020 Jun 13	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -19438,7 +19438,7 @@
 46443	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 46444	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 46445	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
-46446	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
+46446	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 46447	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 46448	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 46449	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
@@ -19871,7 +19871,7 @@
 47005	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 47006	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 47007	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
-47008	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
+47008	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 47009	deb FY-1C *	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 47010	deb FY-1C *	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
 47011	deb FY-1C *	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
@@ -19879,7 +19879,7 @@
 47013	deb FY-1C *	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 47014	deb FY-1C *	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
 47015	deb FY-1C *	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
-47016	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
+47016	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 47018	deb FY-1C *	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 47019	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
 47020	deb FY-1C *	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
@@ -21893,7 +21893,7 @@
 49354	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	OX	0		0		0.0		0.0		0.0		-
 49355	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	OX	0		0		0.0		0.0		0.0		-
 49356	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
-49357	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
+49357	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	OX	0		0		0.0		0.0		0.0		-
 49358	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
 49359	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	2024 Dec 10	R	0		0		0.0		0.0		0.0		-
 49360	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
@@ -23840,7 +23840,7 @@
 52967	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
 52968	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
 52969	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
-52970	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
+52970	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	OX	0		0		0.0		0.0		0.0		-
 52971	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
 52972	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
 52973	deb Centaur AV-073	D  P	US	ULAL	2018 Oct 17	-	O	0		0		0.0		0.0		0.0		-
@@ -26138,7 +26138,7 @@
 55513	deb CZ-6A Y2	D  P	CN	CNSA	2022 Nov 11	-	O	0		0		0.0		0.0		0.0		-
 55514	deb CZ-6A Y2	D  P	CN	CNSA	2022 Nov 11	-	O	0		0		0.0		0.0		0.0		-
 55515	deb CZ-6A Y2	D  P	CN	CNSA	2022 Nov 11	-	O	0		0		0.0		0.0		0.0		-
-55516	deb CZ-6A Y2	D  P	CN	CNSA	2022 Nov 11	-	O	0		0		0.0		0.0		0.0		-
+55516	deb CZ-6A Y2	D  P	CN	CNSA	2022 Nov 11	2026 Dec 13	R	0		0		0.0		0.0		0.0		-
 55517	deb CZ-6A Y2	D  P	CN	CNSA	2022 Nov 11	2023 May  4	R	0		0		0.0		0.0		0.0		-
 55518	deb CZ-6A Y2	D  P	CN	CNSA	2022 Nov 11	2023 May  4	R	0		0		0.0		0.0		0.0		-
 55519	deb CZ-6A Y2	D  P	CN	CNSA	2022 Nov 11	-	O	0		0		0.0		0.0		0.0		-
@@ -27940,7 +27940,7 @@
 57411	Starlink 30214	P      O  M	US	SPXS	2023 Jul 20	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57412	Starlink 30182	P      R  M	US	SPXS	2023 Jul 20	2026 Oct 14 0604	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57413	Starlink 30191	P      L  M	US	SPXS	2023 Jul 20	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
-57414	Starlink 30193	P      L  M	US	SPXS	2023 Jul 20	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
+57414	Starlink 30193	P      R  M	US	SPXS	2023 Jul 20	2026 Dec 15 1932	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57415	Starlink 30208	P      O  M	US	SPXS	2023 Jul 20	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57416	Starlink 30224	P      R  M	US	SPXS	2023 Jul 20	2026 Oct 24 1812	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 57417	Starlink 30043	P      O  M	US	SPXS	2023 Jul 20	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
@@ -28799,7 +28799,7 @@
 58277	TIGER-5	P	L	OQT	2023 Nov 11	2026 Apr 21	R	10	?	10	?	0.3		0.2		0.3		Box+2 pan
 58278	Flock 4q-19	P	US	PLAN	2023 Nov 11	2025 May 31	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 58279	Flock 4q-8	P	US	PLAN	2023 Nov 11	2025 Feb 25	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
-58280	Flock 4q-28	P	US	PLAN	2023 Nov 11	-	O	5.700		5.700		0.3		0.1		0.3		Box+2 pan
+58280	Flock 4q-28	P	US	PLAN	2023 Nov 11	2026 Dec 12	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 58281	Aether 1	P	CA	KEPLER	2023 Nov 11	2026 Jun 19 1106?	R	125		125		0.5		0.5		2.0	?	Box + 2 pan
 58282	Flock 4q-27	P	US	PLAN	2023 Nov 11	2026 Nov 30	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 58283	Flock 4q-17	P	US	PLAN	2023 Nov 11	2026 Apr 30	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
@@ -34260,7 +34260,7 @@
 63871	Starlink 34013	P      O  M	US	SPXS	2025 May 10	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63872	Starlink 34059	P      O  M	US	SPXS	2025 May 10	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63873	Starlink 33987	P      O  M	US	SPXS	2025 May 10	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-63874	Starlink 34052	P      R  M	US	SPXS	2025 May 10	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+63874	Starlink 34052	P      R  M	US	SPXS	2025 May 10	2026 Dec 17 0800?	R	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63875	Starlink 34023	P      O  M	US	SPXS	2025 May 10	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63876	Starlink 34061	P      R  M	US	SPXS	2025 May 10	2026 May  8	R	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63877	Starlink 33778	P      O  M	US	SPXS	2025 May 10	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
@@ -35943,7 +35943,7 @@
 65596	Starlink 35253	P      O  M	US	SPXS	2025 Sep 13	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 65597	Starlink 35263	P      O  M	US	SPXS	2025 Sep 13	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 65598	Starlink 35248	P      O  M	US	SPXS	2025 Sep 13	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-65599	Starlink 35245	P      R  M	US	SPXS	2025 Sep 13	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+65599	Starlink 35245	P      R  M	US	SPXS	2025 Sep 13	2026 Dec 16 0857	R	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 65600	Starlink 35229	P      O  M	US	SPXS	2025 Sep 13	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 65601	Starlink 35234	P      O  M	US	SPXS	2025 Sep 13	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 65602	Starlink 35255	P      O  M	US	SPXS	2025 Sep 13	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
@@ -36512,7 +36512,7 @@
 66173	Starlink 35634	P      O  M	US	SPXS	2025 Oct 25	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 66174	HTV-X1	PP-H-V-	J	JAXA	2025 Oct 26	2025 Oct 29 1558	GRP	10000		7600		8.0		4.4		18.2		Cyl+2 pan
 66175	Gao Fen 14-02	P	CN	YWZB	2025 Oct 26	-	O	6500	?	5500	?	6.0	?	2.5	?	15.0	?	Box + 2 Pan
-66176	CZ-3B Y111 Stage 3	R3	CN	CASC	2025 Oct 26	-	O	8400	?	2800	?	12.4		3.0		12.4		Cyl
+66176	CZ-3B Y111 Stage 3	R3	CN	CASC	2025 Oct 26	2026 Dec 16 1518	R	8400	?	2800	?	12.4		3.0		12.4		Cyl
 66177	Starlink 35352	P      O  M	US	SPXS	2025 Oct 26	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 66178	Starlink 35363	P      O  M	US	SPXS	2025 Oct 26	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 66179	Starlink 35346	P      O  M	US	SPXS	2025 Oct 26	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
@@ -37652,7 +37652,7 @@
 67361	Starlink 35306	P      O  M	US	SPXS	2026 Jan  9	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 67362	Starlink 36428	P      O  M	US	SPXS	2026 Jan  9	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 67363	Lemur-2 FikretDengiz	P	L	SPIREL	2026 Jan 11	-	O	4.600		4.600		0.3		0.1		0.3		Box+2 pan
-67364	Dcubed-1	P        ?	D	DCUBED	2026 Jan 11	-	O	5		5		0.3		0.1		0.9		Box+boom
+67364	Dcubed-1	P	D	DCUBED	2026 Jan 11	-	O	5		5		0.3		0.1		0.9		Box+boom
 67365	Lemur-2 Mario-Sousa	P	L	SPIREL	2026 Jan 11	-	O	4.600		4.600		0.3		0.1		0.3		Box+2 pan
 67366	Lemur-2 Callum-K-J	P	L	SPIREL	2026 Jan 11	-	O	4.600		4.600		0.3		0.1		0.3		Box+2 pan
 67367	Lemur-2 Sonnenblume	P	L	SPIREL	2026 Jan 11	-	O	4.600		4.600		0.3		0.1		0.3		Box+2 pan

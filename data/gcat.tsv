@@ -1,5 +1,5 @@
 #Satcat	Name	Type	State	Owner	LDate	DDate	Status	Mass	MassFlag	DryMass	DryFlag	Length	LFlag	Diameter	DFlag	Span	SpanFlag	Shape
-# Updated 2026 Dec 15 2246:39
+# Updated 2026 Dec 16 1650:12
 00005	Vanguard I	P	US	NRL	1958 Mar 17	-	O	2		2		0.1		0.1		0.1		Sphere
 00011	Vanguard II	P	US	BSC	1959 Feb 17	-	O	10		10		0.5		0.5		0.5		Sphere
 00012	Vanguard SLV-4 Stage 3	R3	US	BSC	1959 Feb 17	-	O	195		22		1.5		0.7		1.5		Cyl
@@ -37552,7 +37552,7 @@
 67244	WHDW 17-09	P      O  M	CN	ZXW	2025 Dec 25	-	O	700	?	700	?	3.0	?	1.0	?	10.0	?	Box + 2 Pan
 67245	CZ-8A Y6 Stage 2	R2	CN	CASC	2025 Dec 25	-	O	8000	?	2800	?	12.4		3.4		12.4		Cyl
 67246	Feng Yun 4C	P   G	CN	NSMC	2025 Dec 26	-	O	5380		3000	?	4.2		3.3		10.0	?	Box + panel
-67247	CZ-3B Y113 Stage 3	R3	CN	CASC	2025 Dec 26	2026 Jul 1 0048	R	8400	?	2800	?	12.4		3.0		12.4		Cyl
+67247	CZ-3B Y120 Stage 3	R3	CN	CASC	2025 Dec 26	2026 Jul 1 0048	R	8400	?	2800	?	12.4		3.0		12.4		Cyl
 67248	Fregat No. 142-602	R4      ?	RU	NPOL	2025 Dec 28	-	O	6600		1000		1.7		3.3		3.3		Irr
 67249	Marafon No. 1	P       ?	RU	NPOPM/MAIO	2025 Dec 28	-	O	67		67		0.7		0.3		0.7		Box
 67250	deb Fregat?	D  X    ?	RU	NPOL	2025 Dec 28	-	O	0		0		0.0		0.0		0.0		-

@@ -1,5 +1,5 @@
 #Satcat	Name	Type	State	Owner	LDate	DDate	Status	Mass	MassFlag	DryMass	DryFlag	Length	LFlag	Diameter	DFlag	Span	SpanFlag	Shape
-# Updated 2026 Dec 17 2248:55
+# Updated 2026 Dec 19 1616:07
 00005	Vanguard I	P	US	NRL	1958 Mar 17	-	O	2		2		0.1		0.1		0.1		Sphere
 00011	Vanguard II	P	US	BSC	1959 Feb 17	-	O	10		10		0.5		0.5		0.5		Sphere
 00012	Vanguard SLV-4 Stage 3	R3	US	BSC	1959 Feb 17	-	O	195		22		1.5		0.7		1.5		Cyl
@@ -12994,7 +12994,7 @@
 37437	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 37438	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 37439	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
-37440	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
+37440	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 37441	deb FY-1C	D  W	CN	CASC	1999 May 10	-	O	0		0		0.0		0.0		0.0		-
 37442	deb FY-1C	D  W	CN	CASC	1999 May 10	2023 Nov 20	R	0		0		0.0		0.0		0.0		-
 37443	deb FY-1C	D  W	CN	CASC	1999 May 10	-	OX	0		0		0.0		0.0		0.0		-
@@ -13275,7 +13275,7 @@
 37846	GalileoSat-1	P	I-ESA	ESA/GSAEU	2011 Oct 21	-	O	700		700		2.7		1.6		14.5		Box + 2 Pan
 37847	GalileoSat-2	P	I-ESA	ESA/GSAEU	2011 Oct 21	-	O	700		700		2.7		1.6		14.5		Box + 2 Pan
 37848	Fregat-MT No. 1030	R4	RU	NPOL	2011 Oct 21	-	O	6550		1050		1.7		3.3		3.3		Irr
-37849	Suomi NPP	P	US	GSFC/NOAA	2011 Oct 28	-	O	2128		1400	?	3.6		1.4		10.0	?	Box + Pan
+37849	Suomi NPP	P	US	GSFC/NOAA	2011 Oct 28	2026 Dec 12 0845?	D	2128		1400	?	3.6		1.4		10.0	?	Box + Pan
 37850	deb Kosmos-2251	D  I	RU	KVR	1993 Jun 16	2025 Jan 15	R	0		0		0.0		0.0		0.0		-
 37851	DICE-1	P	US	USU	2011 Oct 28	2024 Aug 11	R	2		2		0.2		0.1		10.0		Box + Ant
 37852	DICE-2	P	US	USU	2011 Oct 28	2024 May  7	R	2		2		0.2		0.1		10.0		Box + Ant
@@ -18925,18 +18925,18 @@
 45738	Starlink 1474	P      R  M	US	SPXS	2020 Jun 13	2026 Feb 23 1830?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45739	Starlink 1475	P      R+ M	US	SPXS	2020 Jun 13	2025 Dec 14 0032	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45740	Starlink 1479	P      R  M	US	SPXS	2020 Jun 13	2025 Jan 22 0628	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-45741	Starlink 1480	P      R  M	US	SPXS	2020 Jun 13	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+45741	Starlink 1480	P      R  M	US	SPXS	2020 Jun 13	2026 Dec 17 1013	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45742	Starlink 1481	P      R  M	US	SPXS	2020 Jun 13	2025 Aug 24	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45743	Starlink 1483	P      R+ M	US	SPXS	2020 Jun 13	2024 Dec 21 1601	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45744	Starlink 1500	P      R cM	US	SPXS	2020 Jun 13	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45745	Starlink 1503	P      R  M	US	SPXS	2020 Jun 13	2025 May 15 1100?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45746	Starlink 1504	P      M+ M	US	SPXS	2020 Jun 13	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-45747	Starlink 1506	P      L  M	US	SPXS	2020 Jun 13	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+45747	Starlink 1506	P      M  M	US	SPXS	2020 Jun 13	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45748	Starlink 1507	P      M+ M	US	SPXS	2020 Jun 13	2025 Jun 16 0725?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45750	Starlink 1391	P      R  M	US	SPXS	2020 Jun 13	2025 Feb 24 0602	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45751	Starlink 1464	P      R  M	US	SPXS	2020 Jun 13	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45753	Starlink 1476	P      R  M	US	SPXS	2020 Jun 13	2025 Sep 10 1042	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-45754	Starlink 1477	P      L  M	US	SPXS	2020 Jun 13	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+45754	Starlink 1477	P      M  M	US	SPXS	2020 Jun 13	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45755	Starlink 1478	P      R  M	US	SPXS	2020 Jun 13	2026 Nov  4 0100?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45756	Starlink 1484	P      M+ M	US	SPXS	2020 Jun 13	2026 Mar 22	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45757	Starlink 1486	P      M  M	US	SPXS	2020 Jun 13	2025 Jan  4 0653	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -18952,7 +18952,7 @@
 45770	Starlink 1462	P      R+ M	US	SPXS	2020 Jun 13	2024 Oct 17 2120	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45771	Starlink 1463	P      R  M	US	SPXS	2020 Jun 13	2025 Mar 22 0231?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45772	Starlink 1470	P      R  M	US	SPXS	2020 Jun 13	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-45773	Starlink 1482	P      L  M	US	SPXS	2020 Jun 13	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+45773	Starlink 1482	P      M  M	US	SPXS	2020 Jun 13	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45774	Starlink 1485	P      R  M	US	SPXS	2020 Jun 13	2025 Nov  4 0200?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45775	Starlink 1488	P      M  M	US	SPXS	2020 Jun 13	2024 Nov 12	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45776	Starlink 1489	P      M+ M	US	SPXS	2020 Jun 13	2025 Jun 20 1815?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -25682,7 +25682,7 @@
 55038	Lemur-2 MMolo	P	L	SPIREL	2023 Jan  3	2024 Oct 20	R	4.600		4.600		0.3		0.1		0.3		Box+2 pan
 55039	Flock 4y-1	P	US	PLAN	2023 Jan  3	2024 Dec 24	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 55040	Flock 4y-16	P	US	PLAN	2023 Jan  3	2025 Jun 28	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
-55041	Skykraft 1 Carrier	P	AU	SKYKR	2023 Jan  3	-	O	100	?	100	?	0.6	?	0.1	?	0.6	?	Box
+55041	Skykraft 1 Carrier	P	AU	SKYKR	2023 Jan  3	2026 Dec 17 1244?	R	100	?	100	?	0.6	?	0.1	?	0.6	?	Box
 55042	Flock 4y-33	P	US	PLAN	2023 Jan  3	2025 Sep 24	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 55043	Flock 4y-11	P	US	PLAN	2023 Jan  3	2025 Oct 19	R	5.700		5.700		0.3		0.1		0.3		Box+2 pan
 55044	Sternula-1	P	DK	STERN	2023 Jan  3	2025 Jan  7 0251:36	R	10		10		0.3		0.2		0.6		Box+Ant
@@ -34528,7 +34528,7 @@
 64156	Starlink 34277	P      O  M	US	SPXS	2025 May 27	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64157	Starlink 34343	P      M  M	US	SPXS	2025 May 27	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64158	Starlink 34166	P      O  M	US	SPXS	2025 May 27	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-64159	Starlink 34344	P      R  M	US	SPXS	2025 May 27	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+64159	Starlink 34344	P      R  M	US	SPXS	2025 May 27	2026 Dec 17 1825	R	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64160	Starlink 34339	P      O  M	US	SPXS	2025 May 27	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64161	Starlink 34341	P      O  M	US	SPXS	2025 May 27	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 64162	Starlink 34317	P      O  M	US	SPXS	2025 May 27	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan

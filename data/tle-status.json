@@ -1,1 +1,1 @@
-{"at":1798163486664,"want":316,"active":{"ok":0,"err":"fetch failed"},"catnr":{"tried":0,"ok":0,"err":null},"kept":311,"missing":["47654","47931","53316","58435","82903"]}
+{"at":1798196813905,"want":316,"active":{"ok":1,"total":15737,"hit":296},"catnr":{"tried":20,"ok":11,"err":"HTTP 404"},"kept":4,"missing":["47654","47931","53316","58435","82903"]}

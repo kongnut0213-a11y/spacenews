@@ -1,5 +1,5 @@
 #Satcat	Name	Type	State	Owner	LDate	DDate	Status	Mass	MassFlag	DryMass	DryFlag	Length	LFlag	Diameter	DFlag	Span	SpanFlag	Shape
-# Updated 2026 Dec 24 2354:52
+# Updated 2026 Dec 26 1804:12
 00005	Vanguard I	P	US	NRL	1958 Mar 17	-	O	2		2		0.1		0.1		0.1		Sphere
 00011	Vanguard II	P	US	BSC	1959 Feb 17	-	O	10		10		0.5		0.5		0.5		Sphere
 00012	Vanguard SLV-4 Stage 3	R3	US	BSC	1959 Feb 17	-	O	195		22		1.5		0.7		1.5		Cyl
@@ -33771,7 +33771,7 @@
 63382	Starlink 33633	P      R  M	US	SPXS	2025 Mar 26	2026 Apr 26 1600?	R	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63383	Starlink 33748	P      O  M	US	SPXS	2025 Mar 26	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63384	Starlink 33658	P      O  M	US	SPXS	2025 Mar 26	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-63385	Starlink 33616	P      R  M	US	SPXS	2025 Mar 26	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+63385	Starlink 33616	P      R  M	US	SPXS	2025 Mar 26	2026 Dec 24	R	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63386	Starlink 33571	P      O  M	US	SPXS	2025 Mar 26	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63387	Starlink 33533	P      O  M	US	SPXS	2025 Mar 26	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 63388	Starlink 33629	P      O  M	US	SPXS	2025 Mar 26	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
@@ -36907,7 +36907,7 @@
 66573	Starlink 35650	P      O  M	US	SPXS	2025 Nov 21	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 66574	Starlink 35812	P      O  M	US	SPXS	2025 Nov 21	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 66575	Starlink 35810	P      O  M	US	SPXS	2025 Nov 21	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
-66576	Starlink 35814	P      R  M	US	SPXS	2025 Nov 21	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
+66576	Starlink 35814	P      R  M	US	SPXS	2025 Nov 21	2026 Dec 24	R	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 66577	Starlink 35815	P      O  M	US	SPXS	2025 Nov 21	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 66578	Starlink 35743	P      O  M	US	SPXS	2025 Nov 21	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan
 66579	Starlink 35868	P      O  M	US	SPXS	2025 Nov 21	-	O	575		530	?	0.3	?	4.1		29.0	?	Box + pan

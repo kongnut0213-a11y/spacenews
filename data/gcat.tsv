@@ -1,5 +1,5 @@
 #Satcat	Name	Type	State	Owner	LDate	DDate	Status	Mass	MassFlag	DryMass	DryFlag	Length	LFlag	Diameter	DFlag	Span	SpanFlag	Shape
-# Updated 2026 Dec 24 1115:32
+# Updated 2026 Dec 24 2354:52
 00005	Vanguard I	P	US	NRL	1958 Mar 17	-	O	2		2		0.1		0.1		0.1		Sphere
 00011	Vanguard II	P	US	BSC	1959 Feb 17	-	O	10		10		0.5		0.5		0.5		Sphere
 00012	Vanguard SLV-4 Stage 3	R3	US	BSC	1959 Feb 17	-	O	195		22		1.5		0.7		1.5		Cyl
@@ -24237,7 +24237,7 @@
 53463	FUTABA	P    D	J	KYUT	2022 Jul 15	2023 Feb 16	R	1		1		0.1		0.1		0.1		Box
 53464	TUMnanosat	P    D	MD	TUMD	2022 Jul 15	2023 Jan 31	R	1		1		0.1		0.1		0.1		Box
 53465	Starlink 4415	P      R  M	US	SPXS	2022 Aug 12	-	O	300		275	?	0.2	?	2.8		9.0	?	Box + pan
-53466	Starlink 4398	P      R  M	US	SPXS	2022 Aug 12	-	O	300		275	?	0.2	?	2.8		9.0	?	Box + pan
+53466	Starlink 4398	P      R  M	US	SPXS	2022 Aug 12	2026 Dec 23 1725	R	300		275	?	0.2	?	2.8		9.0	?	Box + pan
 53467	Starlink 4394	P      R  M	US	SPXS	2022 Aug 12	2026 Dec 20 0400?	R	300		275	?	0.2	?	2.8		9.0	?	Box + pan
 53468	Starlink 4400	P      O  M	US	SPXS	2022 Aug 12	-	O	300		275	?	0.2	?	2.8		9.0	?	Box + pan
 53469	Starlink 4399	P      O  M	US	SPXS	2022 Aug 12	-	O	300		275	?	0.2	?	2.8		9.0	?	Box + pan

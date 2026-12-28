@@ -1,5 +1,5 @@
 #Satcat	Name	Type	State	Owner	LDate	DDate	Status	Mass	MassFlag	DryMass	DryFlag	Length	LFlag	Diameter	DFlag	Span	SpanFlag	Shape
-# Updated 2026 Dec 26 1804:12
+# Updated 2026 Dec 27 2314:53
 00005	Vanguard I	P	US	NRL	1958 Mar 17	-	O	2		2		0.1		0.1		0.1		Sphere
 00011	Vanguard II	P	US	BSC	1959 Feb 17	-	O	10		10		0.5		0.5		0.5		Sphere
 00012	Vanguard SLV-4 Stage 3	R3	US	BSC	1959 Feb 17	-	O	195		22		1.5		0.7		1.5		Cyl
@@ -18944,7 +18944,7 @@
 45759	Starlink 1493	P      R  M	US	SPXS	2020 Jun 13	2026 Dec 16 0009	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45760	Starlink 1494	P      R  M	US	SPXS	2020 Jun 13	2026 Jun 15	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45762	Starlink 1499	P      M+bM	US	SPXS	2020 Jun 13	2024 Dec 19?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
-45764	Starlink 1502	P      R  M	US	SPXS	2020 Jun 13	-	O	260		248	?	0.2	?	2.8		9.0	?	Box + pan
+45764	Starlink 1502	P      R  M	US	SPXS	2020 Jun 13	2026 Dec 26 2037	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45766	Starlink 1509	P      M  M	US	SPXS	2020 Jun 13	2024 Nov 24 1657	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45767	Starlink 1511	P      R+ M	US	SPXS	2020 Jun 13	2024 Dec 29 1100?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
 45768	Starlink 1521	P      R  M	US	SPXS	2020 Jun 13	2024 Mar  9 0551?	R	260		248	?	0.2	?	2.8		9.0	?	Box + pan
@@ -21743,7 +21743,7 @@
 49162	Starlink 3082	P      R  M	US	SPXS	2021 Sep 14	2024 Nov  7 0737	R	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 49163	Starlink 3088	P      L mM	US	SPXS	2021 Sep 14	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 49164	Starlink 3106	P      L mM	US	SPXS	2021 Sep 14	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
-49165	Starlink 3052	P      R  M	US	SPXS	2021 Sep 14	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
+49165	Starlink 3052	P      R  M	US	SPXS	2021 Sep 14	2026 Dec 25 2352	R	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 49166	Starlink 3089	P      L mM	US	SPXS	2021 Sep 14	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 49167	Starlink 3054	P      R  M	US	SPXS	2021 Sep 14	-	O	297		275	?	0.2	?	2.8		9.0	?	Box + pan
 49168	Starlink 3101	P      R mM	US	SPXS	2021 Sep 14	2025 Apr 13 2353	R	297		275	?	0.2	?	2.8		9.0	?	Box + pan
@@ -32417,7 +32417,7 @@
 61979	Starlink 32578	P      O  M	US	SPXS	2024 Nov 14	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 61980	Starlink 32517	P      O  M	US	SPXS	2024 Nov 14	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 61981	Starlink 32522	P      O  M	US	SPXS	2024 Nov 14	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
-61982	Starlink 32560	P      R  M	US	SPXS	2024 Nov 14	-	O	730		700	?	0.3	?	4.1		29.0	?	Box + pan
+61982	Starlink 32560	P      R  M	US	SPXS	2024 Nov 14	2026 Dec 15 1530?	R	730		700	?	0.3	?	4.1		29.0	?	Box + pan
 61983	Tianzhou-8	PP H V	CN	CMSEO	2024 Nov 15	2024 Nov 15 1832	DK	6683		6000		9.0		3.350		9.0		Step cyl + 2 pan
 61984	CZ-7 Y9 Stage 2	R2	CN	CNSA	2024 Nov 15	2024 Nov 24 1342	R	6000		6000		11.5		3.350		11.5		Cyl
 61985	deb CZ-7	D  O	CN	CNSA	2024 Nov 15	2024 Nov 20	R	0		0		0.0		0.0		0.0		-
